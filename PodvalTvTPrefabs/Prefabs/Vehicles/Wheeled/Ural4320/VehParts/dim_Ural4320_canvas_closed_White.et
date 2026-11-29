@@ -1,0 +1,14 @@
+GenericEntity : "{96C3B0980A16D7E3}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Ural4320_canvas_closed.et" {
+ ID "7782E7168503CFC1"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{6AF97888150CFCFE}" {
+     SourceMaterial "Ural_4320_canvas"
+     AssignedMaterial "{1BDF09FE8EF14463}Assets/Vehicles/Wheeled/Ural4320/Data/Ural_4320_Canvas_White.emat"
+    }
+   }
+  }
+ }
+ coords 4392.135 238.371 7284.459
+}

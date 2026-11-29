@@ -1,0 +1,51 @@
+Vehicle : "{6F4D5B56F4905A62}Prefabs/Vehicles/Wheeled/TIGR/Unarmed/GAZ_TIGR_v2_Unarmed_Green.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{61C72D78C6BB9E9F}" {
+     SourceMaterial "ext_1"
+     AssignedMaterial "{5739E834B4513226}Assets/Vehicles/Wheeled/GAZ_TIGR_233014/Data/Ext1/dim_ext_1_White_Multi.emat"
+    }
+    MaterialAssignClass "{61C72D78C6BB9E87}" {
+     SourceMaterial "ext_2"
+     AssignedMaterial "{ACC080FB5B5C008B}Assets/Vehicles/Wheeled/GAZ_TIGR_233014/Data/Ext2/dim_ext_2_White_Multi.emat"
+    }
+    MaterialAssignClass "{61C72D78C6BB9EBD}" {
+     SourceMaterial "ext_3"
+     AssignedMaterial "{3BC7F81899010361}Assets/Vehicles/Wheeled/GAZ_TIGR_233014/Data/Ext3/dim_ext_3_White_Multi.emat"
+    }
+    MaterialAssignClass "{61C72D78C6BB9EB4}" {
+     SourceMaterial "ext_4"
+     AssignedMaterial "{19C2B08F2CAC5342}Assets/Vehicles/Wheeled/GAZ_TIGR_233014/Data/Ext4/dim_ext_4_White_Multi.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo UpperDoors {
+     Prefab ""
+    }
+    EntitySlotInfo LABEL_R {
+     PivotID "door_r01"
+     Offset 0 0 0.3772
+     Angles 0 -180 0
+     Prefab "{B2D379B095B8D10C}Prefabs/Vehicles/Wheeled/M998/VehParts/ION Logo/dim_UN_Decal.et"
+    }
+    EntitySlotInfo LABEL_L {
+     PivotID "door_l01"
+     Offset -0.0001 -0.0443 0.082
+     Prefab "{B2D379B095B8D10C}Prefabs/Vehicles/Wheeled/M998/VehParts/ION Logo/dim_UN_Decal.et"
+    }
+    EntitySlotInfo LABEL_H {
+     PivotID "v_hood"
+     Offset 0.0002 0.1107 0.4549
+     Angles 0 90 86.6704
+     Prefab "{B2D379B095B8D10C}Prefabs/Vehicles/Wheeled/M998/VehParts/ION Logo/dim_UN_Decal.et"
+    }
+   }
+  }
+ }
+ coords 4409.295 238.999 7275.273
+ angles -3.575 0.075 -1.196
+}

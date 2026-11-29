@@ -1,0 +1,13 @@
+SCR_ChimeraCharacter : "{A00A4093FDC54CEC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_SL.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Officer"
+    Icon "{B0B3E06A17B8AC6D}UI/Icons/officer.edds"
+   }
+  }
+ }
+ coords 5975.082 11.288 4202.431
+ angles 0 60 0
+}

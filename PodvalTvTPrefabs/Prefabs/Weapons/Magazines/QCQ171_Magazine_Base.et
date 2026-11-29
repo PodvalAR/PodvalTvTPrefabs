@@ -1,6 +1,11 @@
-GenericEntity {
+GenericEntity : "{F9E1A46E3ABA116F}Prefabs/Weapons/Core/Magazine_Base.et" {
  ID "6A4A2E13BCE6ED20"
  components {
+  InventoryMagazineComponent "{51EED12B803954CC}" {
+   Attributes SCR_ItemAttributeCollection "{51EED12B86960275}" {
+    CommonItemType "RHS_RIFLE_AMMO"
+   }
+  }
   InventoryMagazineComponent "{6A4A2E13BCE6ED3C}" {
    Attributes SCR_ItemAttributeCollection "{6A4A2E13BCE6ED02}" {
     CommonItemType "RHS_RIFLE_AMMO"

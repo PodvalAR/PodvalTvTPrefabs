@@ -1,0 +1,6 @@
+MatPBRBasic {
+ Color 0.839 0.839 0.839 1
+ SpecularMul 1.4
+ BCRMap "{880759543AA25F17}Assets/Characters/Vest/Data/SpecOps_Vest_UN_BCR.edds"
+ NMOMap "{18DA394ABF395E47}Assets/Characters/Vest/Data/SpecOps_Vest_NMO.edds"
+}

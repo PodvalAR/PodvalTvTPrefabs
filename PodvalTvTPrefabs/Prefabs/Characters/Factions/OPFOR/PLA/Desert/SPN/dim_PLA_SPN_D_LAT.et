@@ -1,0 +1,42 @@
+SCR_ChimeraCharacter : "{A52AD73FB005E13D}Prefabs/Characters/Factions/OPFOR/PLA/NAVY/SF/Modern/dim_PLA_Modern_SF_N_LAT.et" {
+ ID "520EC961A090B1EE"
+ components {
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{472FBE7683ECDB98}Prefabs/Characters/HeadGear/Helmet_OPSCORE/variants/PLA/Helmet_OPSCORE_SF_Desert_Peltor_PLA.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{B791D1FCC0EB7ADD}Prefabs/Characters/Uniforms/Jacket_PLA_Type21_Rolled_Desert.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{485F7D09BFE86E90}Prefabs/Characters/Uniforms/ACU_pants/ACU_pants_PLA_Type21_Desert.et"
+    }
+    LoadoutSlotInfo Boots {
+     Prefab "{AB116B8D9F8E374F}Prefabs/Characters/Footwear/Solomon_midtops.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A2CC320EE0CC0E}" {
+     TargetStorage "Pants/ACU_pants_PLA_Type21_Desert.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC320EF5FDA1}" {
+     TargetStorage "Pants/ACU_pants_PLA_Type21_Desert.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC320ED36F78}" {
+     TargetStorage "Jacket/Jacket_PLA_Type21_Rolled_Desert.et"
+    }
+    ItemsInitConfigurationItem "{6AC56486A1FA721D}" {
+     TargetStorage "Jacket/Jacket_PLA_Type21_Rolled_Desert.et"
+    }
+    ItemsInitConfigurationItem "{6AC56486AECD012F}" {
+     TargetStorage "Jacket/Jacket_PLA_Type21_Rolled_Desert.et"
+    }
+   }
+  }
+ }
+ coords 6441.347 214.375 2377.443
+ angles 0 150 0
+}

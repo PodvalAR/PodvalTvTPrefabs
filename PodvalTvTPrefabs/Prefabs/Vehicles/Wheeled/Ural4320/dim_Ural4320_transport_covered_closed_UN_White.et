@@ -1,0 +1,33 @@
+Vehicle : "{9DD4FD3527CB46C8}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered_closed.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6AF97888397F3D48}" {
+     SourceMaterial "Ural_Body"
+     AssignedMaterial "{06FC9D0797DCB20C}Assets/Vehicles/Wheeled/Ural4320/Data/dim_Ural_4320_Body_CIV_White.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    EntitySlotInfo Label_L {
+     Prefab "{B2D379B095B8D10C}Prefabs/Vehicles/Wheeled/M998/VehParts/ION Logo/dim_UN_Decal.et"
+    }
+    EntitySlotInfo Label_R {
+     Prefab "{B2D379B095B8D10C}Prefabs/Vehicles/Wheeled/M998/VehParts/ION Logo/dim_UN_Decal.et"
+    }
+    RegisteringComponentSlotInfo Cargo {
+     Prefab "{3C8EE2D3AB64E1E5}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/dim_Ural4320_cargo_canvas_closed_White.et"
+    }
+    EntitySlotInfo Label_Hood {
+     PivotID "v_root"
+     Offset 0 2.0255 2.7344
+     Angles 0 90 81.1821
+     Prefab "{B2D379B095B8D10C}Prefabs/Vehicles/Wheeled/M998/VehParts/ION Logo/dim_UN_Decal.et"
+    }
+   }
+  }
+ }
+ coords 4400.382 237.986 7285.473
+}

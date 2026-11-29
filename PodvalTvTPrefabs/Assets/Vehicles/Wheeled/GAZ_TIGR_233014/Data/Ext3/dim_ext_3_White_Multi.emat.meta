@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{3BC7F81899010361}Assets/Vehicles/Wheeled/GAZ_TIGR_233014/Data/Ext3/dim_ext_3_White_Multi.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+  EMATResourceClass Xbox : PC {
+  }
+ }
+}

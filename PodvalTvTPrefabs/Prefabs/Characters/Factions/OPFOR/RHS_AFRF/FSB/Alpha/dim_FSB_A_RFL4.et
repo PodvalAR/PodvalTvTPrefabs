@@ -1,0 +1,56 @@
+SCR_ChimeraCharacter : "{762780535F28CADC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Shturm/dim_FSB_Shturm_Rifleman_3.et" {
+ ID "520EC961A090B1EE"
+ components {
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{4CFB7BD1B99EA447}Prefabs/Weapons/Rifles/AK74M/variants/RG/Rifle_AK103_b30_b31s_b33_pt1_rk3_RailCover_RG.et"
+  }
+  SCR_CharacterIdentityComponent "{5584CBC63E092DBC}" {
+   Override 0
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{63CB32BA56F020A3}Prefabs/Characters/HeadGear/Helmet_LShZ/variants/RGOlive/DIM_LSHZ_2.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{FDED08161F3A5AE6}Prefabs/Characters/Uniforms/Shirt_CP_G3/MC/dim_G3_FSB_MC_1.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{E5786E4660B49155}Assets/Defender/Prefbabs/Vest_def2_olive.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{7BDF3DD1CB3730A3}Prefabs/Characters/Uniforms/Pants_CP_G3/CP_G3_Pants_KpadsG3_MC.et"
+    }
+    LoadoutSlotInfo Boots {
+     Prefab "{09E2F277F5B672E8}Prefabs/Characters/Footwear/Solomon_4dgtx.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{A07E9633F643D6EC}Prefabs/Characters/Vests/Vest_Smersh/Vest_Smersh_Green_01.et"
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab "{1E991CD19C6F7659}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Brown.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68C77140753D41CF}" {
+     TargetStorage "Pants/CP_G3_Pants_KpadsG3_MC.et"
+    }
+    ItemsInitConfigurationItem "{68C771407514E828}" {
+     TargetStorage "Pants/CP_G3_Pants_KpadsG3_MC.et"
+    }
+    ItemsInitConfigurationItem "{68C77140756B85FC}" {
+     TargetStorage "Jacket/dim_G3_FSB_MC_1.et"
+    }
+    ItemsInitConfigurationItem "{68C7714145469608}" {
+     TargetStorage "Vest/Vest_Smersh_Green_01.et"
+     PrefabsToSpawn {
+      "{ABD59EB741A3F47D}Prefabs/Weapons/Magazines/AK103_magazine/Magazine_762x39_plastic_AK_30rnd_7N23.et" "{ABD59EB741A3F47D}Prefabs/Weapons/Magazines/AK103_magazine/Magazine_762x39_plastic_AK_30rnd_7N23.et" "{ABD59EB741A3F47D}Prefabs/Weapons/Magazines/AK103_magazine/Magazine_762x39_plastic_AK_30rnd_7N23.et" "{ABD59EB741A3F47D}Prefabs/Weapons/Magazines/AK103_magazine/Magazine_762x39_plastic_AK_30rnd_7N23.et" "{ABD59EB741A3F47D}Prefabs/Weapons/Magazines/AK103_magazine/Magazine_762x39_plastic_AK_30rnd_7N23.et" "{ABD59EB741A3F47D}Prefabs/Weapons/Magazines/AK103_magazine/Magazine_762x39_plastic_AK_30rnd_7N23.et" "{ABD59EB741A3F47D}Prefabs/Weapons/Magazines/AK103_magazine/Magazine_762x39_plastic_AK_30rnd_7N23.et" "{ABD59EB741A3F47D}Prefabs/Weapons/Magazines/AK103_magazine/Magazine_762x39_plastic_AK_30rnd_7N23.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et" ""
+     }
+    }
+   }
+  }
+ }
+ coords 140.887 1 147.313
+}

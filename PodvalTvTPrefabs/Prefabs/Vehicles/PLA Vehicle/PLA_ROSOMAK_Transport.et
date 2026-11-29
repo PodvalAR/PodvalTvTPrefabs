@@ -1,0 +1,47 @@
+Vehicle : "{CD3A724819D4E820}Prefabs/Vehicles/PLA Vehicle/PLA_NAVY_ROSOMAK_Transport.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6AC6DD2F40BD8FE0}" {
+     SourceMaterial "rosomak_Body_exterior"
+     AssignedMaterial "{9994145031137657}modele/Data/dim_rosomak_Body_exterior_PLA.emat"
+    }
+    MaterialAssignClass "{6AC6DD2F40BD8FC8}" {
+     SourceMaterial "rosomak_body_exteriorSEC"
+     AssignedMaterial "{58353D5A326E7F42}modele/Data/rosomak_body_exteriorSECengine.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{5B3C76B1B94BF043}Prefabs/Vehicles/Wheeled/LAV25/VehParts/Wheels/dim_Rosomak_wheel_left_03_PLA_1.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{37684251058F7F6D}Prefabs/Vehicles/Wheeled/LAV25/VehParts/Wheels/dim_Rosomak_wheel_left_03_PLA_2.et"
+    }
+    SCR_WheelSlotInfo Wheel_L03 {
+     Prefab "{5B3C76B1B94BF043}Prefabs/Vehicles/Wheeled/LAV25/VehParts/Wheels/dim_Rosomak_wheel_left_03_PLA_1.et"
+    }
+    SCR_WheelSlotInfo Wheel_L04 {
+     Prefab "{53D0D13E3EEFE134}Prefabs/Vehicles/Wheeled/LAV25/VehParts/Wheels/Rosomak_wheel_left_03.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{5B3C76B1B94BF043}Prefabs/Vehicles/Wheeled/LAV25/VehParts/Wheels/dim_Rosomak_wheel_left_03_PLA_1.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{37684251058F7F6D}Prefabs/Vehicles/Wheeled/LAV25/VehParts/Wheels/dim_Rosomak_wheel_left_03_PLA_2.et"
+    }
+    SCR_WheelSlotInfo Wheel_R03 {
+     Prefab "{5B3C76B1B94BF043}Prefabs/Vehicles/Wheeled/LAV25/VehParts/Wheels/dim_Rosomak_wheel_left_03_PLA_1.et"
+    }
+    SCR_WheelSlotInfo Wheel_R04 {
+     Prefab "{53D0D13E3EEFE134}Prefabs/Vehicles/Wheeled/LAV25/VehParts/Wheels/Rosomak_wheel_left_03.et"
+    }
+   }
+  }
+ }
+ coords 4700.284 137.562 6086.94
+ angles 0 75.874 0
+}

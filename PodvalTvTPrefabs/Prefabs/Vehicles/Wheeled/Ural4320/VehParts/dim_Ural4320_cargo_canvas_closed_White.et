@@ -1,0 +1,21 @@
+GenericEntity : "{159F48EDCF903D1F}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Ural4320_cargo_canvas_closed.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{6AF978880562D28B}" {
+     SourceMaterial "base1"
+     AssignedMaterial "{7B0E0C6C72F86521}Assets/Vehicles/Wheeled/Ural4320/Data/dim_Ural_4320_Cargo_White.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{5D83561ABAB4ED0D}" {
+   Slots {
+    RegisteringComponentSlotInfo Canvas {
+     Prefab "{8C8852A494964DA2}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/dim_Ural4320_canvas_closed_White.et"
+    }
+   }
+  }
+ }
+ coords 4395.376 238.011 7287.218
+}

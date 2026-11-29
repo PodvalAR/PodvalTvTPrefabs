@@ -1,0 +1,13 @@
+GameEntity : "{B6CC74F306F54A8D}Prefabs/Items/Equipment/Patches/Patch_Base.et" {
+ ID "5DB09136945FC6DB"
+ components {
+  BaseLoadoutClothComponent "{5DB09136B1C9859A}" {
+   WornMaterialsOverride {
+    "{50DF8711E8454241}Assets/Characters/Patches/data/rhs_patch_ru_big_right.emat"
+   }
+   ItemMaterialsOverride {
+    "{50DF8711E8454241}Assets/Characters/Patches/data/rhs_patch_ru_big_right.emat"
+   }
+  }
+ }
+}

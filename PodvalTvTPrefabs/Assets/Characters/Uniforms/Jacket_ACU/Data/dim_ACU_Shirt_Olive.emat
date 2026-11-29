@@ -1,0 +1,7 @@
+MatPBRBasic {
+ SpecularMul 1.64
+ RoughnessScale 2.19
+ EnableFarHiding 1
+ BCRMap "{17E33BCABEF9700C}Assets/Characters/Uniforms/Jacket_ACU/Data/ACU_Shirt_OD_BCR.edds"
+ NMOMap "{6C4546CE8CA2DA27}Assets/Characters/Uniforms/Jacket_ACU/Data/ACU_Shirt_NMO.edds"
+}

@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{06FC9D0797DCB20C}Assets/Vehicles/Wheeled/Ural4320/Data/dim_Ural_4320_Body_CIV_White.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+  EMATResourceClass Xbox : PC {
+  }
+ }
+}

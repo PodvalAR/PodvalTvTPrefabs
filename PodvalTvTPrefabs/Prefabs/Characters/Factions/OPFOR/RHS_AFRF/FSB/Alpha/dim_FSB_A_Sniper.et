@@ -1,0 +1,71 @@
+SCR_ChimeraCharacter : "{012A86F6711E5FA2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Shturm/dim_FSB_Shturm_Rifleman_2.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#AR-Role_Sniper"
+    Icon "{C2F1754E5C8182D0}UI/Icons/dim/FSB_Alpha_Sniper.edds"
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{5689013DE2CA80B8}Prefabs/Weapons/Rifles/ORSIS/dim_Rifle_T5000_PLA.et"
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFB7}" {
+   WeaponTemplate "{EE239B5D7297A414}Prefabs/Weapons/Rifles/SR3M/Rifle_SR3M_supr.et"
+  }
+  SCR_CharacterIdentityComponent "{5584CBC63E092DBC}" {
+   Override 0
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{CDCF54B2ED24445E}Prefabs/Characters/HeadGear/Helmet_LShZ/variants/RGOlive/DIM_Helmet_LShZ_new_Blk_HC_Sordin_RGOlive.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{91B93CF6A3FED5C8}Prefabs/Characters/Uniforms/Shirt_CP_G3/MC/dim_G3_FSB_MC_2.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{E5786E4660B49155}Assets/Defender/Prefbabs/Vest_def2_olive.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{7BDF3DD1CB3730A3}Prefabs/Characters/Uniforms/Pants_CP_G3/CP_G3_Pants_KpadsG3_MC.et"
+    }
+    LoadoutSlotInfo Boots {
+     Prefab "{09E2F277F5B672E8}Prefabs/Characters/Footwear/Solomon_4dgtx.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{A07E9633F643D6EC}Prefabs/Characters/Vests/Vest_Smersh/Vest_Smersh_Green_01.et"
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab "{1E991CD19C6F7659}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_Brown.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68C77140753D41CF}" {
+     TargetStorage "Pants/CP_G3_Pants_KpadsG3_MC.et"
+    }
+    ItemsInitConfigurationItem "{68C771407514E828}" {
+     TargetStorage "Pants/CP_G3_Pants_KpadsG3_MC.et"
+    }
+    ItemsInitConfigurationItem "{68C77140756B85FC}" {
+     TargetStorage "Jacket/dim_G3_FSB_MC_2.et"
+    }
+    ItemsInitConfigurationItem "{68C7714145469608}" {
+     TargetStorage "Vest/Vest_Smersh_Green_01.et"
+     PrefabsToSpawn {
+      "{EC7B103D65AE78EC}Prefabs/Weapons/Magazines/Magazine_338_Orsis_5rnd_BP.et" "{EC7B103D65AE78EC}Prefabs/Weapons/Magazines/Magazine_338_Orsis_5rnd_BP.et" "{EC7B103D65AE78EC}Prefabs/Weapons/Magazines/Magazine_338_Orsis_5rnd_BP.et" "{EC7B103D65AE78EC}Prefabs/Weapons/Magazines/Magazine_338_Orsis_5rnd_BP.et" "{EC7B103D65AE78EC}Prefabs/Weapons/Magazines/Magazine_338_Orsis_5rnd_BP.et" "{EC7B103D65AE78EC}Prefabs/Weapons/Magazines/Magazine_338_Orsis_5rnd_BP.et"
+     }
+    }
+    ItemsInitConfigurationItem "{68C771415B1D9767}" {
+     TargetStorage "Vest/Vest_Smersh_Green_01.et"
+     PrefabsToSpawn {
+      "{91836E59CE2497BC}Prefabs/Weapons/Magazines/sr3m_magazine_30rnd/Magazine_9x39_SR3M_30rnd_SP5_base.et" "{91836E59CE2497BC}Prefabs/Weapons/Magazines/sr3m_magazine_30rnd/Magazine_9x39_SR3M_30rnd_SP5_base.et" "{9F9D2A11F3D39866}Prefabs/Weapons/Magazines/sr3m_magazine_30rnd/Magazine_9x39_SR3M_30rnd_SP6_base.et"
+     }
+    }
+   }
+  }
+ }
+ coords 147.097 1 147.362
+}

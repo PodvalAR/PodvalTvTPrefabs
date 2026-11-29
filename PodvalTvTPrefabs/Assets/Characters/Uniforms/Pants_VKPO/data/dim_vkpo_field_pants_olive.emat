@@ -1,0 +1,4 @@
+MatPBRMulti : "{0FB93B007F4E3A39}Assets/_BaseMaterials/Characters_MatPBRMulti.emat" {
+ BCR_1 "{74981A4D5B467222}Assets/Characters/Uniforms/Pants_VKPO/data/rhs_vkpo_field_pants_olive_BCR.edds"
+ NMO_1 "{BC88C68BE6D95789}Assets/Characters/Uniforms/Pants_VKPO/data/rhs_vkpo_field_pants_NMO.edds"
+}

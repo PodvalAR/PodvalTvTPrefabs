@@ -1,0 +1,16 @@
+GameEntity : "{E293B758B9712C06}Prefabs/Characters/Vests/SpecOps_Vest/SpecOps_Vest_OD.et" {
+ ID "50D8C49B3558F152"
+ components {
+  BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
+   WornModel "{E81E4F18FF5D560F}Assets/Characters/Vest/Spec_Ops_armor_NoFlag.xob"
+   WornMaterialsOverride {
+    "{EFB18EE32CBAA57C}Assets/Characters/Vest/Data/DIM_SpecOps_Vest_UN.emat"
+   }
+   ItemMaterialsOverride {
+    "{EFB18EE32CBAA57C}Assets/Characters/Vest/Data/DIM_SpecOps_Vest_UN.emat"
+   }
+  }
+ }
+ coords 4398.228 237.442 7296.922
+ angles 0 -150 0
+}

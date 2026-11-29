@@ -1,0 +1,34 @@
+GameEntity : "{E5BE663442A4621A}Prefabs/Characters/Uniforms/ACU_jacket/ACU_jacket_UCP.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "ACU Jacket (MC)"
+     Description "ACU Jacket – the field coat component of the U.S. Army's Army Combat Uniform. Made from durable cotton/nylon ripstop fabric in the Operational Camouflage Pattern (OCP)"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornModel "{95B3B3003F1AFEE4}Assets/Characters/Uniforms/Jacket_ACU/GD_ACU_Shirt.xob"
+   WornMaterialsOverride {
+    "{E10272580142463A}Assets/Characters/Uniforms/Jacket_ACU/Data/dim_ACU_Shirt_Olive.emat"
+   }
+   ItemModel "{A76C29C2C1DC3DA3}Assets/Characters/Uniforms/Jacket_ACU/GD_ACU_Shirt_Item.xob"
+   ItemMaterialsOverride {
+    "{E10272580142463A}Assets/Characters/Uniforms/Jacket_ACU/Data/dim_ACU_Shirt_Olive.emat"
+   }
+   DeflatedModel "{10F1E026FF5CCC4E}Assets/Characters/Uniforms/Jacket_ACU/GD_ACU_Shirt_Def.xob"
+   AreaTypeWhenModelChange {
+    LoadoutArmoredVestSlotArea "{6AF97882B92F1546}" {
+    }
+    LoadoutVestArea "{6AF97882B92F153D}" {
+    }
+    LoadoutBackpackArea "{6AF97882B92F1538}" {
+    }
+   }
+   IgnoreCloth 0
+  }
+ }
+ coords 194.847 1 143.008
+}

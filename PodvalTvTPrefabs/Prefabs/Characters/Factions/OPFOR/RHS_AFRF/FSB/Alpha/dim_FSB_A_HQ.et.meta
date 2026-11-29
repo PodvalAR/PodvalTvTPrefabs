@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{A99E8B9FD80EAE94}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_HQ.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}
