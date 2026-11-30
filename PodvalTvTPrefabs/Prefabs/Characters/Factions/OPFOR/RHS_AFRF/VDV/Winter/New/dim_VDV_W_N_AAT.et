@@ -1,0 +1,66 @@
+SCR_ChimeraCharacter : "{4C7BB35921F4A079}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Rolled/dim_AFRF_Rolled_AAT.et" {
+ ID "520EC961A090B1EE"
+ components {
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{BDC5BF98E37612AE}Prefabs/Characters/HeadGear/Helmet_6B47/Winter/Helmet_6b47_Cover_Winter_Headset_2.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{001011A913C3BFFE}Prefabs/Characters/Uniforms/Jacket_Bars/GD_Bars_Jacket_Klyaksa.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{772E2F1EA26AE867}Prefabs/Characters/Uniforms/Pants_Bars/GD_Bars_Pants_Winter_In.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{2A8F19DAE1FECF83}Prefabs/Characters/Vests/Vest_6Sh117/variants/6B45_Pouches_EMR_Small/GD_6B45_6Sh117_EMR_Rfl.et"
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab "{8266820FFDE17477}Prefabs/Characters/Handwear/Gloves_Wool_01/Gloves_Wool_01.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A2CC320EE0CC0E}" {
+     TargetStorage "Pants/GD_Bars_Pants_Winter_In.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC320EF5FDA1}" {
+     TargetStorage "Pants/GD_Bars_Pants_Winter_In.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC3209B3FFBE}" {
+     TargetStorage "Jacket/GD_Bars_Jacket_Klyaksa.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32CCD2E5D3}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/slot/Pouch_Ratnik_ak_pouch_new_1.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32CE7164D0}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/slot2/Pouch_Ratnik_ak_pouch_new_2.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32CAA891FB}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/slot3/Pouch_Ratnik_ak_pouch_new_3.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32D309BBFC}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/arsbelt/Pouch_Ratnik_GND_Pouch_2.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32DC4D37DD}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/slot4/Pouch_Ratnik_ak_pouch_new_1.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32EE31C4E2}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/arsbelt2/Pouch_Ratnik_GND_Pouch_3.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32F45F0382}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/appi/Pouch_Ratnik_GND_Pouch_2.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32FB0D16CA}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/uni1/Pouch_Ratnik_Uni_Pouch_1.et"
+    }
+    ItemsInitConfigurationItem "{694731D93F7F8CA8}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/uni2/Pouch_Ratnik_Uni_Pouch_2.et"
+    }
+   }
+  }
+ }
+ coords 1942.723 7.187 3175.979
+ angles 0 -90 0
+}

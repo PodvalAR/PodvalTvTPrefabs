@@ -1,0 +1,10 @@
+GameEntity : "{50B958C01C53BF80}Prefabs/Characters/Vests/Vest_TV110_Pouches/Minimap_ArsArma_GMR_OD.et" {
+ ID "50E0B40D7407B664"
+ components {
+  BaseLoadoutClothComponent "{5242D72632990471}" {
+   WornModel "{4C0FDA7A04E9592F}Assets/Items/Equipment/Backpacks/Backpack_Ratnik_Suharka/rhs_ratnik_suharka_type1_item.xob"
+   ItemModel "{4C0FDA7A04E9592F}Assets/Items/Equipment/Backpacks/Backpack_Ratnik_Suharka/rhs_ratnik_suharka_type1_item.xob"
+  }
+ }
+ coords 1943.258 7.238 3181.947
+}

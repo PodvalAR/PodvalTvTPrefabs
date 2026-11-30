@@ -1,0 +1,27 @@
+SCR_ChimeraCharacter : "{FA35D3CE9ADC2B11}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_PL_Opt.et" {
+ ID "520EC961A090B1EE"
+ components {
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{E1C12C214105827E}Prefabs/Characters/HeadGear/Helmet_IHPS/dim_IHPS_Cover_winter.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{C1C93CD19684A13C}Prefabs/Characters/Uniforms/Shirt_CP_G3/MC_ALP_camo/CP_G3_Shirt_ColA_OutT_FullS_MC_ALP.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{E9316D5E26AABD70}Prefabs/Characters/Uniforms/Pants_CP_G3/MC_ALP_camo/CP_G3_Pants_no_kpads_MC_ALP.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A00A6AAA54EFB8}" {
+     TargetStorage "Pants/CP_G3_Pants_no_kpads_MC_ALP.et"
+    }
+   }
+  }
+ }
+ coords 2176.665 11.823 2943.708
+ angles 0 -90 0
+}

@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{D039F89AC9B6015F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Winter/New/dim_VDV_W_N_AAT.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

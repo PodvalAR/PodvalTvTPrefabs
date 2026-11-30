@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{B38975E7667E270F}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_Marksman_M110.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

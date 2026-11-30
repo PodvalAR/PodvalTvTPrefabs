@@ -1,0 +1,16 @@
+GameEntity : "{7F8F1EDB55338760}Prefabs/Characters/HeadGear/Helmet_6B47/Winter/Helmet_6b47_Cover_Winter_2.et" {
+ ID "50D485E1435D6C72"
+ components {
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo Goggles {
+     Prefab "{DE4D9CF819CA2104}Prefabs/Characters/Eyewear/Eyewear_6b50/Black/GD_Eyewear_6b50_Wear_On_Black.et"
+    }
+    RHS_LoadoutSlotInfo Headset {
+     Prefab "{150CBCB5E706F291}Prefabs/Characters/HeadGear/Headphones_6M2/Headphones_6M2-1.et"
+    }
+   }
+  }
+ }
+ coords 109.215 1 102.695
+}

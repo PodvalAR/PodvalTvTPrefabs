@@ -1,0 +1,26 @@
+SCR_ChimeraCharacter : "{8C844FA2A8030344}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_Crew.et" {
+ ID "520EC961A090B1EE"
+ components {
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Jacket {
+     Prefab "{6CDCD0D5B936B49E}Prefabs/Characters/Uniforms/Jacket_PCU_L5/Jacket_PCU_L5_MCAlpine.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{0DC98B93AD3209FF}Prefabs/Characters/Uniforms/Pants_FROG/Pants_FROG_MCAlpine.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A00A6AAA54EFB8}" {
+     TargetStorage "Pants/Pants_FROG_MCAlpine.et"
+    }
+    ItemsInitConfigurationItem "{68A00A6AAA6E64F1}" {
+     TargetStorage "Jacket/Jacket_PCU_L5_MCAlpine.et"
+    }
+   }
+  }
+ }
+ coords 3190.331 11.823 73.831
+}

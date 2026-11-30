@@ -1,0 +1,81 @@
+SCR_ChimeraCharacter : "{0E6E4BD30C5D0056}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Rolled/dim_AFRF_Rolled_Sniper.et" {
+ ID "520EC961A090B1EE"
+ components {
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{36587E9EF54A67FE}Prefabs/Characters/HeadGear/Helmet_6B47/Winter/Helmet_6b47_Cover_Winter_Mask_Headset_1.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{001011A913C3BFFE}Prefabs/Characters/Uniforms/Jacket_Bars/GD_Bars_Jacket_Klyaksa.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{772E2F1EA26AE867}Prefabs/Characters/Uniforms/Pants_Bars/GD_Bars_Pants_Winter_In.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab ""
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{B51086883672C62C}Prefabs/Characters/Vests/Vest_6Sh117/variants/6B45_Pouches_EMR_Small/GD_6B45_6Sh117_EMR_Marksman.et"
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab "{8266820FFDE17477}Prefabs/Characters/Handwear/Gloves_Wool_01/Gloves_Wool_01.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A2CC320EE0CC0E}" {
+     TargetStorage "Pants/GD_Bars_Pants_Winter_In.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC320EF5FDA1}" {
+     TargetStorage "Pants/GD_Bars_Pants_Winter_In.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC3209B3FFBE}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/slot4/Pouch_Ratnik_azart_pouch_new.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32CE7164D0}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/slot/Pouch_Ratnik_Uni_Pouch_2.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32CAA891FB}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/slot2/Pouch_Ratnik_Uni_Pouch_1.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32D309BBFC}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/slot3/Pouch_Ratnik_Uni_Pouch_1.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32DC4D37DD}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/appi/Pouch_Ratnik_Uni_Pouch_2.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32EE31C4E2}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/radio/Backpack_Suharka_Type1_Pouch.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC32F45F0382}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/holster/Pouch_Ratnik_GND_Pouch_4.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC33048A6D32}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/arsbelt/Pouch_Ratnik_GND_Pouch_2.et"
+    }
+    ItemsInitConfigurationItem "{68CB278F4A570FFE}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/radio/Backpack_Suharka_Type1_Pouch.et"
+    }
+    ItemsInitConfigurationItem "{694731D93F7F8CA8}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/arsbelt2/Pouch_Ratnik_GND_Pouch_3.et"
+    }
+    ItemsInitConfigurationItem "{69477CFAB1821969}" {
+     TargetStorage "Jacket/GD_Bars_Jacket_Klyaksa.et"
+    }
+    ItemsInitConfigurationItem "{6947458FBFA9B02F}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/uni1/Pouch_Ratnik_Uni_Pouch_1.et"
+    }
+    ItemsInitConfigurationItem "{6947458FC10CD0CF}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/PistolHolster/GD_Ratnik_Holster.et"
+    }
+    ItemsInitConfigurationItem "{6947458FC17C8050}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Marksman.et/Mag_Holster/GD_Ratnik_PistolPouch.et"
+    }
+   }
+  }
+ }
+ coords 1942.472 7.24 3176.675
+ angles 0 -90 0
+}

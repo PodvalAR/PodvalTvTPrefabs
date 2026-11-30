@@ -10,6 +10,9 @@ GenericEntity : "{647F0942FB2563E6}Prefabs/Misc/Laptop/Military_Laptop.et" {
      Name "#AR-EditableEntity_Suitcase_01_Name"
      Description "Чемодан, содержащий в себе различную полезную информацию"
     }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     ItemVolume 7000
+    }
     ItemAnimationAttributes ItemAnimationAttributes "{5E02C300D46C6FF3}" {
      HandAdditiveRotation 0 0 0
      HandAdditiveTranslation 0 -0.21 -0.03
@@ -18,8 +21,14 @@ GenericEntity : "{647F0942FB2563E6}Prefabs/Misc/Laptop/Military_Laptop.et" {
      PreviewRenderAttributes "{5E02B490B1363B05}" {
       PreviewModel "{8C8D2EF181A72B14}Assets/Props/Civilian/Suitcase_01/Suitcase_01.xob"
      }
+     CharacterModifierAttributes "{5E2080E7341F7C84}" {
+      CanBeEquippedInVehicle 0
+      AllowJumping 0
+     }
     }
    }
+   StoragePurpose 0 0x1
+   SaveInLoadout 0
   }
  }
  coords 6797.317 116.781 2940.374

@@ -1,0 +1,20 @@
+SCR_ChimeraCharacter : "{18382D3630CE7169}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Winter/New/dim_VDV_W_N_SL.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Командир роты"
+    Icon "{631E0A0EDCB63B8A}UI/Icons/company_leader.edds"
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{A22C976003AA5BA3}Prefabs/Characters/HeadGear/Hat_Ushanka_01/Hat_Ushanka_01_folded.et"
+    }
+   }
+  }
+ }
+ coords 1982.201 6.649 3120.036
+ angles 0 90 0
+}

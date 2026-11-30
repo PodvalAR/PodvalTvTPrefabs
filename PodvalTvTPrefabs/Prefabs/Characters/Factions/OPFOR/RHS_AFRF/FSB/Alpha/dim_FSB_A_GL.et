@@ -38,9 +38,10 @@ SCR_ChimeraCharacter : "{C3F7961C1EF64017}Prefabs/Characters/Factions/OPFOR/RHS_
      TargetStorage "Pants/CP_G3_Pants_KpadsG3_MC.et"
     }
     ItemsInitConfigurationItem "{68C77140756B85FC}" {
-     TargetStorage "Jacket/dim_G3_FSB_MC_2.et"
+     TargetStorage "Vest/Vest_Smersh_Green_01.et"
     }
     ItemsInitConfigurationItem "{68C7714145469608}" {
+     Enabled 0
      TargetStorage "Vest/Vest_Smersh_Green_01.et"
     }
     ItemsInitConfigurationItem "{68C771415B1D9767}" {
