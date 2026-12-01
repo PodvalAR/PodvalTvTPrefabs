@@ -1,0 +1,39 @@
+SCR_ChimeraCharacter : "{18382D3630CE7169}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Winter/New/dim_VDV_W_N_SL.et" {
+ ID "520EC961A090B1EE"
+ components {
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{C62892E4D4EF86F4}Prefabs/Characters/HeadGear/Helmet_6B47/EMR/6B50/Helmet_6B47_Cover_EMR_6B50_6.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{30062E31AB9DB36D}Prefabs/Characters/Uniforms/VKPO/Prefabs/Field_Jacket_VKPO_syrian_vdv.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{3F282C6772757356}Prefabs/Characters/Vests/Vest_Ratnik_6B45/Vest_Ratnik_6B45_Syria_No_Neck.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{3AF71F9ACC9B7AC5}Prefabs/Characters/Uniforms/VKPO/Prefabs/Field_Pants_VKPO_syrian.et"
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab ""
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A2CC320EE0CC0E}" {
+     TargetStorage "Pants/Field_Pants_VKPO_syrian.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC320EF5FDA1}" {
+     TargetStorage "Pants/Field_Pants_VKPO_syrian.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC320ED36F78}" {
+     TargetStorage "Jacket/Field_Jacket_VKPO_syrian_vdv.et"
+    }
+   }
+  }
+ }
+ coords 6648.876 174.876 8851.903
+ angles 0 60 0
+}

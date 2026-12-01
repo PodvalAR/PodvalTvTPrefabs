@@ -1,4 +1,4 @@
-Vehicle : "{658B80A790C7EFA7}Prefabs/Vehicles/Helicopters/Mi24/Mi24V_armed_9M114.et" {
+Vehicle : "{392760BB2457F661}Prefabs/Vehicles/Helicopters/Mi24/Mi24V_Armed_9M120_X2.et" {
  ID "57DA6675519A417B"
  components {
   SlotManagerComponent "{55BCE45E438E4CFF}" {

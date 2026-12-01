@@ -1,0 +1,45 @@
+Turret : "{78E9F4C87A36268F}Prefabs/Vehicles/Wheeled/K17/Turret_K17_Berezok.et" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{6B02FE79AB263AC8}" {
+     SourceMaterial "Hull"
+     AssignedMaterial "{0354E5922E2BF3FF}Assets/Vehicles/Wheeled/K17bumerang/Data/tan/Hull_tan.emat"
+    }
+    MaterialAssignClass "{6B02FE79AB263ABE}" {
+     SourceMaterial "Turet_Berezhok"
+     AssignedMaterial "{2C8A3DD0AAD4677D}Assets/Vehicles/Wheeled/K17bumerang/Data/tan/Turet_Berezhok_tan.emat"
+    }
+   }
+  }
+  RHS_TurretDestructionComponent "{607CAC85F74C57A9}" {
+   m_aMaterialsRemap {
+    RHS_MaterialRemapContainer "{6B02FE79AB263AB6}" {
+     m_sMaterialName "Hull"
+     m_sMaterialPath "{0354E5922E2BF3FF}Assets/Vehicles/Wheeled/K17bumerang/Data/tan/Hull_tan.emat"
+    }
+    RHS_MaterialRemapContainer "{6B02FE79AB263AB4}" {
+     m_sMaterialName "Turet_Berezhok"
+     m_sMaterialPath "{2C8A3DD0AAD4677D}Assets/Vehicles/Wheeled/K17bumerang/Data/tan/Turet_Berezhok_tan.emat"
+    }
+   }
+  }
+  TurretComponent "{5C829B12B0DE6BCA}" {
+   components {
+    RHS_VehicleNightVisionComponent "{5E7C86A542463356}" {
+     Enabled 0
+    }
+    RHS_VehicleThermalComponent "{69C34D679B189AC9}" {
+     Enabled 0
+    }
+   }
+  }
+  WeaponSlotComponent "{5C8E982104284E92}" {
+   WeaponTemplate ""
+  }
+  WeaponSlotComponent "{5CE63AF8CC840DCE}" {
+   WeaponTemplate ""
+  }
+ }
+}

@@ -1,0 +1,14 @@
+Vehicle : "{944D59BF5EC046D6}Prefabs/Vehicles/Wheeled/K17/APC_K17_Berezok_tan.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{28A199B30BF468D5}Prefabs/Vehicles/Wheeled/K17/dim_Turret_K17_Berezok_tan.et"
+    }
+   }
+  }
+ }
+ coords 427.175 352 317.669
+ angles 0 -85.217 0
+}
