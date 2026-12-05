@@ -8,7 +8,7 @@ SCR_ChimeraCharacter : "{396D531D125A3EDD}Prefabs/Characters/Factions/BLUFOR/RHS
    WeaponTemplate "{AD2709F5F6F0D871}Prefabs/Weapons/Grenades/M18/Smoke_M18_Base.et"
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
-   WeaponTemplate "{21F461A37ED516EA}Prefabs/Weapons/M4A1/M4_2008_USMC.et"
+   WeaponTemplate "{21F461A37ED516EA}Prefabs/Weapons/Rifles/M4A1/M4_2008_USMC.et"
   }
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
@@ -16,7 +16,7 @@ SCR_ChimeraCharacter : "{396D531D125A3EDD}Prefabs/Characters/Factions/BLUFOR/RHS
      Prefab "{BEA4EC16E97F607E}Prefabs/Characters/HeadGear/USMC_Helmet_Cover/RHS_Version/GD_MICH2000_FR_A1.et"
     }
     LoadoutSlotInfo ArmoredVest {
-     Prefab "{8A2241C931123419}Prefabs/Characters/Vests/Paraclete/TF_Vest_Paraclete_RAV_Base.et"
+     Prefab "{8A2241C931123419}Prefabs/Characters/Vests/Vest_Paraclete/GD_Vest_Paraclete_RAV_Base.et"
     }
     LoadoutSlotInfo Vest {
      Prefab "{89E6F9D6EB8E2652}Prefabs/Characters/Vests/GEN2_Pouches/MSA_Paraclete_Rifleman.et"
@@ -28,10 +28,10 @@ SCR_ChimeraCharacter : "{396D531D125A3EDD}Prefabs/Characters/Factions/BLUFOR/RHS
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{6720F9CB5344D10E}" {
-     TargetStorage "Pants/Pants_FROG_Arid.et"
+     TargetStorage "Pants/Pants_FROG_Trousers_Arid.et"
     }
     ItemsInitConfigurationItem "{6720F9CB52FFCEB5}" {
-     TargetStorage "Jacket/Shirt_FROG_Arid.et"
+     TargetStorage "Jacket/Jacket_FROG_Combat_Shirt_Arid.et"
     }
     ItemsInitConfigurationItem "{6720F9CB52DA4A6E}" {
      TargetStorage "Vest/MSA_Paraclete_Rifleman.et/Tros/Pouch_Eagle_Ind_Hydrator_Pack_RG.et"
@@ -41,7 +41,7 @@ SCR_ChimeraCharacter : "{396D531D125A3EDD}Prefabs/Characters/Factions/BLUFOR/RHS
      }
     }
     ItemsInitConfigurationItem "{6720F9CE79E73603}" {
-     TargetStorage "Pants/Pants_FROG_Arid.et"
+     TargetStorage "Pants/Pants_FROG_Trousers_Arid.et"
     }
     ItemsInitConfigurationItem "{673751677F8CDF0B}" {
      TargetStorage "Vest/MSA_Paraclete_Rifleman.et/filbevest/Pouch_FILBE_doubleM4_1.et"
@@ -77,5 +77,4 @@ SCR_ChimeraCharacter : "{396D531D125A3EDD}Prefabs/Characters/Factions/BLUFOR/RHS
   }
  }
  coords 3001.197 140.95 7862.679
- angles 0 0 0
 }

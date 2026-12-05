@@ -21,6 +21,15 @@ SCR_ChimeraCharacter : "{CA0CA56C14364D41}Prefabs/Characters/Factions/BLUFOR/RHS
   }
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
+    ItemsInitConfigurationItem "{6720F9CB5344D10E}" {
+     TargetStorage "Pants/Pants_FROG_Trousers_Arid.et"
+    }
+    ItemsInitConfigurationItem "{6720F9CB52FFCEB5}" {
+     TargetStorage "Jacket/Jacket_FROG_Combat_Shirt_Arid.et"
+    }
+    ItemsInitConfigurationItem "{6720F9CE79E73603}" {
+     TargetStorage "Pants/Pants_FROG_Trousers_Arid.et"
+    }
     ItemsInitConfigurationItem "{673751677FDDC4A0}" {
      TargetStorage "Vest/MSA_Paraclete_Medic.et/filbe/Pouch_FILBE_doubleM4_2.et"
     }
