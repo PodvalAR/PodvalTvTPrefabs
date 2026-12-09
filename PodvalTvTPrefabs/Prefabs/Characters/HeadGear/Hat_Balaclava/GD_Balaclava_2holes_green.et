@@ -1,0 +1,12 @@
+GameEntity : "{2BBF17AC7CD7991D}Prefabs/Characters/HeadGear/Hat_Balaclava/GD_Balaclava_1holes.et" {
+ ID "5112706CD4157AC7"
+ components {
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   WornModel "{A51BCAD5850D01D7}Assets/Characters/HeadGear/Hat_Balaclava/FaceMask_Balaclava_2holes.xob"
+   WornMaterialsOverride {
+    "{C104241E635029DA}Assets/Characters/HeadGear/Hat_Balaclava/Data/FaceMask_Balaclava_Green.emat"
+   }
+  }
+ }
+ coords 76.375 1 102.64
+}

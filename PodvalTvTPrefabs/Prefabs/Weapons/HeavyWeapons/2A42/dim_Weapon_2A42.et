@@ -1,0 +1,16 @@
+GenericEntity : "{50441A9C9DA65037}Prefabs/Weapons/HeavyWeapons/2A42/Weapon_2A42.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  SlotManagerComponent "{6B0CE0532F2C2A94}" {
+   Slots {
+    EntitySlotInfo POD {
+     PivotID "Scene_Root"
+     Offset -0.0184 -0.0637 -1.8066
+     ChildPivotID "snap_weapon"
+     Prefab "{78C35ACEF956747C}Prefabs/Vehicles/Tracked/Kurganets25/VehParts/Turret/RWCS_KORD_Pod.et"
+    }
+   }
+  }
+ }
+ coords 48.338 2.09 108.369
+}

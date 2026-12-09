@@ -1,0 +1,12 @@
+GenericEntity : "{2149560A9BEFBAC2}Prefabs/Items/Core/Equip_Accessory_base.et" {
+ ID "521AC0491712FB3A"
+ components {
+  BWAR_PouchEquipmentStorageComponent "{69C96B4357D17BE7}" {
+   InitialStorageSlots {
+    SCR_EquipmentStorageSlot Grenade {
+     Prefab "{5CC1F37D358B24B1}Prefabs/Weapons/Grenades/BWAR_Smoke_DM45.et"
+    }
+   }
+  }
+ }
+}

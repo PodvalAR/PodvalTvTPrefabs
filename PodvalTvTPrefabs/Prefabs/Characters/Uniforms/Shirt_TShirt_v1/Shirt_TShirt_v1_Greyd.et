@@ -1,0 +1,107 @@
+GameEntity : "{725DD79589D3A311}Prefabs/Characters/Uniforms/Shirt_TShirt_v1/Shirt_TShirt_v1_Grey.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Object "{6305ABF14CA21DF1}Assets/Characters/Uniforms/Shirt_TShirt_v1/TShirt_v1.xob"
+   Materials {
+    MaterialAssignClass "{6B10C6691A6FE404}" {
+     SourceMaterial "low"
+     AssignedMaterial "{88BDCAAFD87C76CC}Assets/Characters/Uniforms/Shirt_TShirt_v1/Data/shirt_v1_grey.emat"
+    }
+   }
+  }
+  SCR_ItemOutfitFactionComponent "{6B10C6691A6FE4FA}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{6B10C6691A6FE4F2}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{6B10C6691A6FE4F1}" {
+      m_AffiliatedFactionKey "CIV"
+      m_iOutfitFactionValue 40
+     }
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   components {
+    SCR_EquipmentStorageComponent "{6B10C6691A6FE4E9}" {
+     Priority 1
+     StoragePurpose 0x40 0x1
+     UseVirtualInventoryReplication 0
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot FlashlightSlot {
+       PivotID "Spine5"
+       Offset -0.1 0.0141 0.1249
+       Enabled 0
+       Prefab "{3A421547BC29F679}Prefabs/Items/Equipment/Flashlights/Flashlight_MX991/Flashlight_MX991.et"
+       AllowedItemTypes {
+        "FLASHLIGHT"
+       }
+       AnimatedMeshRefference "{6F223F9465D881DF}Assets/Characters/Uniforms/Jacket_Denim_01/Jacket_Denim_01.xob"
+      }
+     }
+    }
+   }
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "TShirt_v1 Grey"
+     Description ""
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.8
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 2000
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      CameraOrbitAngles 0 0 0
+      CameraDistanceToItem 4.5
+      FOV 10
+      PreviewWornModel 1
+      PreviewModel "{6F223F9465D881DF}Assets/Characters/Uniforms/Jacket_Denim_01/Jacket_Denim_01.xob"
+     }
+    }
+    m_SlotType SLOT_LOADOUT_STORAGE
+   }
+   Priority 2
+   UseCapacityCoefficient 0
+   CapacityCoefficient 1
+   MaxCumulativeVolume 800
+   MaxItemSize 10 10 10
+   m_fMaxWeight 10
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   AreaType LoadoutJacketArea "{6B10C6691A6FE4DC}" {
+   }
+   Slots {
+    LoadoutSlotInfo DummyBelt {
+    }
+   }
+   WornModel "{6305ABF14CA21DF1}Assets/Characters/Uniforms/Shirt_TShirt_v1/TShirt_v1.xob"
+   WornMaterialsOverride +{
+   }
+   ItemModel "{767EF309DE1AB002}Assets/Characters/Uniforms/Shirt_TShirt_v1/TShirt_v1_item.xob"
+   ItemMaterialsOverride +{
+   }
+   SoundInt 320
+   OverrideMeshesToHide +{
+   }
+   AreaTypeWhenModelChange {
+    LoadoutArmoredVestSlotArea "{6B10C6691A6FE4D7}" {
+    }
+    LoadoutVestArea "{6B10C6691A6FE4D5}" {
+    }
+    LoadoutBackpackArea "{6B10C6691A6FE4D0}" {
+    }
+   }
+  }
+  ActionsManagerComponent "{5104869D194C6245}" {
+   ActionContexts {
+    UserActionContext "{5104869D194C624D}" {
+     Position PointInfo "{5104869D194C6273}" {
+      Offset 0 0.05 0
+     }
+    }
+   }
+  }
+ }
+}

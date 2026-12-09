@@ -1,0 +1,43 @@
+SCR_ChimeraCharacter : "{3414080D6A001061}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Rifleman.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Prefab "{0CF54B9A85D8E0D4}Prefabs/Items/Equipment/Binoculars/Binoculars_M22/Binoculars_M22.et"
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#PDVL_Role_SL"
+    Icon "{61B33057F7F0A4AE}UI/Icons/squad_leader.edds"
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{C545DEED5CED7DFC}Prefabs/Weapons/Rifles/NKG36/dim_G36KE.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Back {
+     Prefab "{77A4C990A6E7291F}Prefabs/Items/Equipment/Radios/BW_ANPRC77.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{AEFC18840E90D82B}Prefabs/Characters/Vests/Belt_KBS/BWAR_Belt_KBS_Squadleader_3FT.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6B0EF96F478FD2B6}" {
+     TargetStorage "Vest/BWAR_Belt_KBS_Squadleader_3FT.et/Hydration/BWAR_Pouches_Hydration_3FT.et"
+    }
+   }
+  }
+ }
+ coords 106.676 1 113.041
+}

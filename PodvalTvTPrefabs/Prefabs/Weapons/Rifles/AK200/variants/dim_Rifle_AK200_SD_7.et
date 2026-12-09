@@ -1,0 +1,19 @@
+GenericEntity : "{837B4C978D150819}Prefabs/Weapons/Rifles/AK200/variants/Rifle_AK200_T1_m300.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    MuzzleComponent "{CA6BE4D6B867541F}" {
+     components {
+      AttachmentSlotComponent "{4E2B66CBA589F625}" {
+       AttachmentSlot InventoryStorageSlot Muzzle {
+        Prefab "{CF17A3DCF383191D}Prefabs/Weapons/Attachments/Muzzle/Supressor_Zenitco_Ten1/Supressor_Zenitco_Ten1.et"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 14359.546 50.906 11970.419
+}

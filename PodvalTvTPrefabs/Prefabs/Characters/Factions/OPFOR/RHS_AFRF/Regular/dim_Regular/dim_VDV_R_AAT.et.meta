@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+  EntityTemplateResourceClass Xbox : PC {
+  }
+ }
+}

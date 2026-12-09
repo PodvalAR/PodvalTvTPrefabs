@@ -1,0 +1,17 @@
+GenericEntity : "{9CB8DEE67DDA7BB9}Prefabs/Items/Equipment/Accessoires/BWAR_Pouches_Radio_02.et" {
+ ID "521AC0491712FB3A"
+ components {
+  BWAR_PouchEquipmentStorageComponent "{6A260C359B3A288B}" {
+   InitialStorageSlots {
+    SCR_EquipmentStorageSlot Radio {
+     Offset -0.0378 -0.0351 0.0125
+     Angles 0 0 0
+     Prefab "{EF8C6B91ACF86AD7}Prefabs/Items/Equipment/Radios/BW_ANJPRC152_Single.et"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{521AC04910AB9954}" {
+   DebugWornModel 0
+  }
+ }
+}

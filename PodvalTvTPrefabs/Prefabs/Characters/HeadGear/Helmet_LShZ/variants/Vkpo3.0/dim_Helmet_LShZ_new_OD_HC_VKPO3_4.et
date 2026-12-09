@@ -1,0 +1,19 @@
+GameEntity : "{72521190A9CE2B2E}Prefabs/Characters/HeadGear/Helmet_LShZ/variants/Vkpo3.0/Helmet_LShZ_new_OD_HC_VKPO3_4.et" {
+ ID "50D485E1435D6C72"
+ components {
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo Goggles {
+     Prefab "{0F7546A421CCA5B6}Prefabs/Characters/Eyewear/Eyewear_6b50/GD_Eyewear_6b50_strap_on_6b47.et"
+    }
+    RHS_LoadoutSlotInfo Headset {
+     Prefab "{F8554F236521F974}Prefabs/Characters/HeadGear/Headphones_6M2/headphones_6m2.et"
+    }
+    RHS_LoadoutSlotInfo Rail_Right {
+     Prefab "{0F6075686526F51D}Prefabs/Items/Equipment/Nightvision/ChargePro/ChargePro.et"
+    }
+   }
+  }
+ }
+ coords 13109.239 6.005 10097.993
+}

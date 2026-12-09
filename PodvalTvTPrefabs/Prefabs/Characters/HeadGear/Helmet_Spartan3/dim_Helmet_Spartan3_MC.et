@@ -1,0 +1,38 @@
+GameEntity : "{A7DEED8AD5EE6356}Prefabs/Characters/HeadGear/Helmet_Spartan3/Helmet_Spartan3_MC.et" {
+ ID "50D485E1435D6C72"
+ components {
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo Goggles {
+     Prefab "{608F66AB8B36B85D}Prefabs/Characters/Eyewear/crossbow/Eyewear_ess_crossbow_blk.et"
+    }
+    RHS_LoadoutSlotInfo Masks {
+     Prefab "{80910048B735B60E}Prefabs/Characters/HeadGear/Balaclavas/LShZ_Balaclava/Balaclava_LShZ_MC.et"
+    }
+    RHS_LoadoutSlotInfo BackVelcro {
+     Offset 0 0.0661 0.1082
+     Prefab "{4B799DDBF2CDF294}Prefabs/Items/Equipment/Patches/Patch_Cat_Blue.et"
+    }
+    RHS_LoadoutSlotInfo NVG {
+     Prefab "{755CE97202EF4D24}Prefabs/Items/Equipment/Accessories/L4G24_EmptyNVGMount/L4G24_EmptyMount_Tan.et"
+    }
+    RHS_LoadoutSlotInfo Headset {
+     Prefab "{EB916F0BF524EF25}Prefabs/Characters/HeadGear/Headphones_Peltor/Headphones_Peltor_black.et"
+    }
+    RHS_LoadoutSlotInfo Rail_Right {
+     Prefab "{0F6075686526F51D}Prefabs/Items/Equipment/Nightvision/ChargePro/ChargePro.et"
+    }
+    RHS_LoadoutSlotInfo TopVelcro {
+     Prefab "{8F54EE49D3317266}Prefabs/Items/Equipment/Nightvision/VipLight/VipLight.et"
+    }
+    RHS_LoadoutSlotInfo LeftVelcro {
+     Prefab "{140729DAE2388C8E}Prefabs/Items/Equipment/Patches/Patch_RU_Flag_Camo_multicam.et"
+    }
+    RHS_LoadoutSlotInfo RightVelcro {
+     Prefab "{30C3A87F16109380}Prefabs/Items/Equipment/Patches/Patch_RU_Flag_Reflective_Orange.et"
+    }
+   }
+  }
+ }
+ coords 5253.855 179.565 3645.338
+}

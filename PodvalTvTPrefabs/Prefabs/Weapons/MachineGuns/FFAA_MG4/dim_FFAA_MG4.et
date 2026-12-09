@@ -1,0 +1,17 @@
+GenericEntity : "{4B22A6292C00BFA7}Prefabs/Weapons/MachineGuns/FFAA_MG4/FFAA_MG4.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{68A9498A87EFE45B}" {
+     AttachmentSlot InventoryStorageSlot "{68A9498A8EDC0EAB}" {
+      Offset 0 0.0059 -0.0551
+      Prefab "{C2012E5C68B2FE0A}Prefabs/Weapons/Attachments/Optics/ZO4x30/BWAR_ZO4x30_RSAS.et"
+     }
+    }
+   }
+  }
+ }
+ coords 104.397 1.33 101.159
+ angles 0 0 0
+}

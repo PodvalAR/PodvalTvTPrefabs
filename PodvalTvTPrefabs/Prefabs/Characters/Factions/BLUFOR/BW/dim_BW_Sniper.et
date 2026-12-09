@@ -1,0 +1,51 @@
+SCR_ChimeraCharacter : "{3414080D6A001061}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Rifleman.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Prefab "{F96BBA7B329ADC1A}Prefabs/Items/Equipment/Binoculars/Rangefinder_Vector21_t.et"
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#PDVL_Role_Sniper"
+    Icon "{0C058E04C5ACCE05}UI/Icons/sniper.edds"
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{ABA74D75DA39A7B9}Prefabs/Weapons/Rifles/NKG28/DIM_G28_Picatinny.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{2BC1AB57F319880B}Prefabs/Characters/HeadGear/Boonie/BWAR_Hat_Boonie_3FT.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{4079EC410AE44688}Prefabs/Characters/Vests/Belt_KBS/BWAR_Belt_KBS_DMR_3FT.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6B0EF96F478FD2B6}" {
+     PrefabsToSpawn {
+      "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et" "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et" "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et" "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et" "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et" "{E1A0B7C3EBDB52BF}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M61_AP.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0EF9779969627A}" {
+     TargetStorage "Jacket/BWAR_Feldbluse_3FT.et"
+     PrefabsToSpawn {
+      "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et" "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et" "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et" "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et" "{2B799AC71D28D1B7}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M80.et" "{E1A0B7C3EBDB52BF}Prefabs/Weapons/Magazines/Magazine_762x51_G28_20rnd_M61_AP.et"
+     }
+    }
+   }
+  }
+ }
+ coords 112.785 1 100.105
+}
