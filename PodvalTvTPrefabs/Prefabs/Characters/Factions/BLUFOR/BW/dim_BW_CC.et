@@ -1,0 +1,18 @@
+SCR_ChimeraCharacter : "{09E3FCBE8D3BC027}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Crew.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#PDVL_Role_CC"
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Back {
+     Prefab "{77A4C990A6E7291F}Prefabs/Items/Equipment/Radios/BW_ANPRC77.et"
+    }
+   }
+  }
+ }
+ coords 4822.544 339 10196.931
+}
