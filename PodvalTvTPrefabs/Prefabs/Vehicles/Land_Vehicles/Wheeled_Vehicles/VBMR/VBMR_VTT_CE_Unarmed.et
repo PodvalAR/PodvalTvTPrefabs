@@ -1,0 +1,88 @@
+Vehicle : "{6B5170DEB2B012AF}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VBMR_VTT_Base.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B1AD48B52852522}" {
+     SourceMaterial "SCORPION"
+     AssignedMaterial "{669A8A81FB819A6A}Assets/Vehicles/Land_Vehicles/Wheeled_Vehicules/_SharedData/Programme SCORPION/Antennas/Data/SCORPION_CE.emat"
+    }
+    MaterialAssignClass "{6B1AD48B52852518}" {
+     SourceMaterial "SHOVEL"
+     AssignedMaterial "{2F426811861DC991}Assets/Vehicles/Land_Vehicles/Wheeled_Vehicules/_SharedData/Programme SCORPION/Common Parts/Shovel/Data/SHOVEL_CE.emat"
+    }
+    MaterialAssignClass "{6B1AD48B52852516}" {
+     SourceMaterial "VBMR_MAT1"
+     AssignedMaterial "{32F36D2A6352BE91}Assets/Vehicles/Land_Vehicles/Wheeled_Vehicules/VBMR/Data/CE/VBMR_MAT1_CE.emat"
+    }
+    MaterialAssignClass "{6B1AD48B52852514}" {
+     SourceMaterial "VBMR_MAT2"
+     AssignedMaterial "{3CED29625EA5B14B}Assets/Vehicles/Land_Vehicles/Wheeled_Vehicules/VBMR/Data/CE/VBMR_MAT2_CE.emat"
+    }
+    MaterialAssignClass "{6B1AD48B52852510}" {
+     SourceMaterial "VBMR_MAT3"
+     AssignedMaterial "{3918EAA5B5F74BFD}Assets/Vehicles/Land_Vehicles/Wheeled_Vehicules/VBMR/Data/CE/VBMR_MAT3_CE.emat"
+    }
+    MaterialAssignClass "{6B1AD48B5285250F}" {
+     SourceMaterial "VBMR_MAT4"
+     AssignedMaterial "{20D1A1F2254BAEFF}Assets/Vehicles/Land_Vehicles/Wheeled_Vehicules/VBMR/Data/CE/VBMR_MAT4_CE.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "#AMF-VBMR-VTT"
+    Description "#AMF-VBMR-Description"
+    m_Image "{15EAFC078164055F}UI/Textures/EditorPreviews/Vehicles/Wheeled/VBMR/VBMR_VTT_CE_4x3.edds"
+    m_aAuthoredLabels + {
+     AMF_CAMO_CE
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{6846DD3261E01D49}" {
+      m_BudgetType RANK_SERGEANT
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{5132D1616A3DF111}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VehParts/VBMR_Wheel_CE.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{5132D1616A3DF111}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VehParts/VBMR_Wheel_CE.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{5132D1616A3DF111}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VehParts/VBMR_Wheel_CE.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{5132D1616A3DF111}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VehParts/VBMR_Wheel_CE.et"
+    }
+    SCR_WheelSlotInfo Wheel_L03 {
+     Prefab "{5132D1616A3DF111}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VehParts/VBMR_Wheel_CE.et"
+    }
+    SCR_WheelSlotInfo Wheel_R03 {
+     Prefab "{5132D1616A3DF111}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VehParts/VBMR_Wheel_CE.et"
+    }
+    RegisteringComponentSlotInfo Turret {
+     Prefab ""
+    }
+    RegisteringComponentSlotInfo Scorpion_Antenna_Antares {
+     Prefab "{535EDFDD88CE2183}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/_SharedData/Programme SCORPION/Antennas/Scorpion_Antennas_Antares_CE.et"
+    }
+    RegisteringComponentSlotInfo Scoprion_Antenna_PilarV {
+     Prefab "{B89D821F6559EB74}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/_SharedData/Programme SCORPION/Antennas/Scorpion_Antennas_PilarV_CE.et"
+    }
+    EntitySlotInfo VBMR_AdditionalArmor_Side {
+     Prefab "{2F2F0E70E4E42BE8}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VehParts/AdditionalArmor/VBMR_AdditionalArmor_Side_CE.et"
+    }
+    EntitySlotInfo VBMR_AdditionalArmor_L01 {
+     Prefab "{214DB06006F18F5F}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VehParts/AdditionalArmor/VBMR_AdditionalArmor_Door_L01_CE.et"
+    }
+    EntitySlotInfo VBMR_AdditionalArmor_R01 {
+     Prefab "{4D831AB192A7EE3B}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VehParts/AdditionalArmor/VBMR_AdditionalArmor_Door_R01_CE.et"
+    }
+   }
+  }
+ }
+}

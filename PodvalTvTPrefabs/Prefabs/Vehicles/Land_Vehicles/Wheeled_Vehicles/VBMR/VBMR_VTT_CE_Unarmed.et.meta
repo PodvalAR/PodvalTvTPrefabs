@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{D035AB073A66F6C9}Prefabs/Vehicles/PLA Vehicle/PLA_ROSOMAK_KB105.et"
+ Name "{144C6975F14C83E2}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VBMR_VTT_CE_Unarmed.et"
  Configurations {
   EntityTemplateResourceClass PC {
   }

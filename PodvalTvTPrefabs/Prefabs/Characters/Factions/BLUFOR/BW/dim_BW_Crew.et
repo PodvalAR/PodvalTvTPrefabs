@@ -22,6 +22,9 @@ SCR_ChimeraCharacter : "{3414080D6A001061}Prefabs/Characters/Factions/BLUFOR/BW/
   }
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A00A6AAA6E64F1}" {
+     TargetStorage "Jacket/BWAR_Feldbluse_3FT.et"
+    }
     ItemsInitConfigurationItem "{6B0EF96F478FD2B6}" {
      TargetStorage "Vest/BWAR_Belt_KBS_Crewmen_3FT.et/Utility/BWAR_Pouches_Admin_3FT.et"
     }

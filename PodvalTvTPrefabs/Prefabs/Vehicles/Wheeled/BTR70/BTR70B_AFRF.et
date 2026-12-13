@@ -29,6 +29,33 @@ Vehicle : "{447CFE8D73F95C40}Prefabs/Vehicles/Wheeled/BTR70/BTR70_AFRF.et" {
      Offset 0 -0.3783 1.3492
      Prefab "{17C463AE0AF61FD9}Prefabs/Vehicles/Wheeled/K4386/VehParts/test.et"
     }
+    EntitySlotInfo Monitor {
+     PivotID "v_body"
+     Offset 1.0482 1.0075 1.3587
+     Angles 0 0 -34.4516
+     Prefab "{DEC20CD6065997DF}Prefabs/Vehicles/Shared/Gauges_Ru/RHS_bus2.et"
+     DisablePhysicsInteraction 1
+    }
+    EntitySlotInfo monitor_2 {
+     PivotID "v_body"
+     Offset 0.583 1.0475 1.7894
+     Prefab "{D051D9D476CC4EE6}Prefabs/Vehicles/Shared/Gauges_Ru/T/Panel_02.et"
+     DisablePhysicsInteraction 1
+    }
+    EntitySlotInfo monitor_3 {
+     PivotID "v_body"
+     Offset 0.583 1.0475 1.8099
+     Angles 0 180 0
+     Prefab "{D051D9D476CC4EE6}Prefabs/Vehicles/Shared/Gauges_Ru/T/Panel_02.et"
+     DisablePhysicsInteraction 1
+    }
+    EntitySlotInfo monitor_4 {
+     PivotID "v_body"
+     Offset 0.5718 0.9965 1.7384
+     Angles 0 -90 0
+     Prefab "{D6370196402EEC81}Prefabs/Vehicles/Shared/Gauges_Ru/RHS_GunnerDisplay.et"
+     DisablePhysicsInteraction 1
+    }
    }
   }
   ActionsManagerComponent "{C97BE5489221AE18}" {
