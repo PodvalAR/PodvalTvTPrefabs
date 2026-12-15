@@ -1,0 +1,8 @@
+GameEntity : "{AE499BA64BCFACB4}Prefabs/Characters/Uniforms/Shirt_Telnyashka/Telnyashka_base.et" {
+ ID "5104869D194C6243"
+ components {
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   WornModel "{B89795D45118AC7B}Assets/Characters/Jackets/Telnyashka/rhs_telnyashka_vkpo.xob"
+  }
+ }
+}

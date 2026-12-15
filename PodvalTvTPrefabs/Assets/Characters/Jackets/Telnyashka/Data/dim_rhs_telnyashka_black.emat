@@ -1,0 +1,4 @@
+MatPBRMulti : "{0FB93B007F4E3A39}Assets/_BaseMaterials/Characters_MatPBRMulti.emat" {
+ BCR_1 "{9EFCB1E98F78EB17}Assets/Characters/Jackets/Telnyashka/Data/dim_black_rhs_telnyashka_BCR.edds"
+ NMO_1 "{F68FB5F30E7FFAAE}Assets/Characters/Jackets/Telnyashka/Data/rhs_telnyashka_NMO.edds"
+}

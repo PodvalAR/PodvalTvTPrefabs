@@ -1,0 +1,63 @@
+SCR_ChimeraCharacter : "{CE5ADA6C88688A34}Prefabs/Characters/Factions/BLUFOR/US/Regular/Desert/dim_US_D_Reg_Rifle.et" {
+ ID "520EC961A090BBD5"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot BinocularSlot {
+       Prefab "{0CF54B9A85D8E0D4}Prefabs/Items/Equipment/Binoculars/Binoculars_M22/Binoculars_M22.et"
+      }
+     }
+    }
+   }
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Разведчик-наблюдатель"
+    Icon "{E48EF7D7727E61F7}UI/Icons/spotter_point.edds"
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{E12126CDE731EED5}Prefabs/Characters/HeadGear/Hat_Boonie_US_01/Hat_Boonie_US_01.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{62DA4BCBA7D9324C}Prefabs/Characters/Vests/SpecOps_Vest/SpecOps_Vest.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab "{B112DD31A5B9A6C1}Prefabs/Items/Equipment/Radios/Radio_ANPRC77_USA.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{2E8829632CBA7A9B}Prefabs/Characters/Vests/Vest_ALICE/Variants/Vest_ALICE_commander.et"
+    }
+    LoadoutSlotInfo Waist {
+     Enabled 1
+     Prefab "{9DF85654DBD4683C}Prefabs/Characters/Belts/Delta_Belt_04.et"
+    }
+    LoadoutSlotInfo Beard {
+     Enabled 1
+     Prefab "{F5998DE01B8CCE40}Prefabs/Characters/FaceGear/Eyewear/goggles.et"
+    }
+    LoadoutSlotInfo FaceSlot {
+     Prefab "{F3AF4290149DC47E}Prefabs/Characters/Coms/Delta_PTT_02.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68C296C24A8F554B}" {
+     TargetStorage "Vest/Vest_ALICE_commander.et/MagPouch/Pouch_ALICE_30rnd_STANAG.et"
+    }
+    ItemsInitConfigurationItem "{68C296CB56D87F2B}" {
+     TargetStorage "Vest/Vest_ALICE_commander.et/MagPouch2/Pouch_ALICE_30rnd_STANAG.et"
+    }
+    ItemsInitConfigurationItem "{68C296CB31DBAE59}" {
+     TargetStorage "Vest/Vest_ALICE_commander.et/Buttpack/Vest_ALICE_buttpack.et"
+    }
+   }
+  }
+ }
+ coords 3720.096 58.837 3256.723
+}

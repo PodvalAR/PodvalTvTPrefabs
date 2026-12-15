@@ -1,0 +1,48 @@
+GameEntity : "{E44990162EBC47B7}Prefabs/Characters/Uniforms/Jacket_M88_base.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Object "{BABDB6891D62C883}Assets/Characters/Jackets/Telnyashka/rhs_telnyashka_item.xob"
+  }
+  SCR_ItemOutfitFactionComponent "{618AD7BA742C881B}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{61A8A841FFD3695A}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{61A8A841FF4AEFAF}" {
+      m_AffiliatedFactionKey "RHS_USAF"
+     }
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#RHS-Uniform_Telnyashka_Name"
+     Description "#RHS-Uniform_Telnyashka_Description"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      CameraOffset 0 0.15 0
+      PreviewWornModel 0
+      PreviewModel "{DCC8881FB5A472DE}Prefabs/Characters/Uniforms/Shirt_Telnyashka/Telnyashka_base_wear.et"
+      LodModel 1
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   Slots {
+    LoadoutSlotInfo DummyBelt {
+     Enabled 0
+     Prefab "{F928D90B6E4B9166}Prefabs/Characters/Vests/Vest_SovietHarness/Vest_SovietHarness_belt_dummy.et"
+    }
+   }
+   WornModel "{2DD11E2A73A50F75}Assets/Characters/Jackets/Telnyashka/rhs_telnyashka.xob"
+   ItemModel "{BABDB6891D62C883}Assets/Characters/Jackets/Telnyashka/rhs_telnyashka_item.xob"
+   OverrideMeshesToHide {
+    "Torso2"
+   }
+   DeflatedModel ""
+  }
+ }
+ coords 965.321 7.001 719.032
+}
