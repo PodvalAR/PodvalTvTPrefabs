@@ -35,6 +35,9 @@ SCR_ChimeraCharacter : "{D1C78AE91411999E}Prefabs/Characters/Factions/OPFOR/RHS_
     ItemsInitConfigurationItem "{68A2CC3209B3FFBE}" {
      TargetStorage "Jacket/dim_Field_Jacket_VKPO_VDV.et"
     }
+    ItemsInitConfigurationItem "{68A2CC33048A6D32}" {
+     TargetStorage "Back/Backpack_RPG_Assistant.et"
+    }
    }
   }
  }
