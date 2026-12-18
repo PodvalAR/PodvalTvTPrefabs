@@ -1,0 +1,16 @@
+GenericEntity : "{8A98A4E8989B7DD0}Prefabs/Weapons/Rifles/SV98/Rifle_SV98.et" {
+ ID "7341D211AA5C8430"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{5E0E3155DB81CDD4}" {
+     AttachmentSlot RHS_SlidingInventoryStorageSlot Scope {
+      Offset 0 0.0035 0.0638
+      Prefab "{7D56528E155B37F5}Prefabs/Weapons/Attachments/Optics/1P69/Optic_1P69.et"
+     }
+    }
+   }
+  }
+ }
+ coords 145.126 1.374 140.727
+}
