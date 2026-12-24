@@ -2,7 +2,14 @@ SCR_ChimeraCharacter : "{7F27DC6280D43B11}Prefabs/Characters/Factions/OPFOR/RHS_
  ID "520EC961A090B1EE"
  components {
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
-   WeaponTemplate "{6BFAABBF2C4B2E48}Prefabs/Weapons/Rifles/AKM/Rifle_AKMN_1P29_SteelMag.et"
+   WeaponTemplate "{04C448179536CD15}Prefabs/Weapons/Rifles/VAL/dim_VAL.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{53F44AFC856BA5FD}Prefabs/Characters/HeadGear/Hat_Beanie_Chechen/GD_Chechen_Hat_Black.et"
+    }
+   }
   }
  }
 }

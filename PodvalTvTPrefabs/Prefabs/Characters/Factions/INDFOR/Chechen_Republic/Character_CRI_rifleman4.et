@@ -4,7 +4,7 @@ SCR_ChimeraCharacter : "{4AD580CA7E9231D9}Prefabs/Characters/Factions/INDFOR/Che
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo Hat {
-     Prefab "{F14913F524AA2C56}Prefabs/Characters/HeadGear/Hat_Beanie/Hat_beanie_Black.et"
+     Prefab "{F14913F524AA2C55}Prefabs/Characters/HeadGear/Hat_Beanie/Hat_beanie_Black.et"
     }
     LoadoutSlotInfo Jacket {
     }

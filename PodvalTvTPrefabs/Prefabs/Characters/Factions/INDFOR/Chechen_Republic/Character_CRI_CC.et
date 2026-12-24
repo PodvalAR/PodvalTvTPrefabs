@@ -20,7 +20,7 @@ SCR_ChimeraCharacter : "{D10161065DC96DDF}Prefabs/Characters/Factions/INDFOR/Che
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo Hat {
-     Prefab "{D7717E7003056408}Prefabs/Characters/HeadGear/Headgear_TSh4/Helmet_tsh4_BEARD.et"
+     Prefab "{661A12D46D095740}Prefabs/Characters/HeadGear/Hat_Beanie/Hat_beanie_Black_Beard_NO_SORDIN.et"
     }
     LoadoutSlotInfo Jacket {
      Prefab "{17DBD854BFF6CD8D}Prefabs/Characters/Uniforms/Shirt_Turtleneck_01/Shirt_Turtleneck_01_grey_Dirty.et"

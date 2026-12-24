@@ -13,7 +13,16 @@ SCR_ChimeraCharacter : "{E39BF95FA4111FC2}Prefabs/Characters/Factions/OPFOR/RHS_
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo Hat {
-     Prefab "{6712676F008320E1}Prefabs/Characters/HeadGear/Helmet_SSh68_01/Helmet_SSh68_Camo2_Balaclava.et"
+     Prefab "{1CBA60FB133136BB}Prefabs/Characters/HeadGear/Hat_Beanie_Chechen/GD_Chechen_Hat_Black_Mask.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{695B2A2560EE0FC0}" {
+     PrefabsToSpawn + {
+      "{54BD5B63F036C09C}Prefabs/Weapons/Magazines/AKM/Magazine_762x39_AK_PMAG_30rnd_AP.et" "{54BD5B63F036C09C}Prefabs/Weapons/Magazines/AKM/Magazine_762x39_AK_PMAG_30rnd_AP.et"
+     }
     }
    }
   }
