@@ -1,0 +1,19 @@
+GenericEntity : "{05CA6B30192D3836}Prefabs/Weapons/Rifles/AK200/variants/dim_Rifle_AK200_XPS_perst_GP.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    MuzzleComponent "{CA6BE4D6B867541F}" {
+     components {
+      AttachmentSlotComponent "{4E2B66CBA589F625}" {
+       AttachmentSlot InventoryStorageSlot Muzzle {
+        Prefab "{CF17A3DCF383191D}Prefabs/Weapons/Attachments/Muzzle/Supressor_Zenitco_Ten1/Supressor_Zenitco_Ten1.et"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 14361.493 50.906 11971.365
+}

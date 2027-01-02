@@ -12,6 +12,9 @@ SCR_ChimeraCharacter : "{A3AA1922DBC58B2E}Prefabs/Characters/Factions/OPFOR/RHS_
     }
    }
   }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{C3387770F1566D07}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/ak103.et"
+  }
   SCR_CharacterIdentityComponent "{5584CBC63E092DBC}" {
    Override 0
   }

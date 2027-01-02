@@ -1,0 +1,32 @@
+SCR_ChimeraCharacter : "{3414080D6A001061}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Rifleman.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#PDVL_Role_AT"
+    Icon "{008BB91082025119}UI/Icons/engineer-1.edds"
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFB7}" {
+   WeaponTemplate "{AB479EBF284550EC}Prefabs/Weapons/Launchers/PzF3/BWAR_Launcher_PzF3_Extended.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Back {
+     Prefab "{B2B998D220FDCED4}Prefabs/Items/Equipment/Backpacks/MR_TRIZIP/GD_MR_TRIZIP_OD.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6B0EF96B945BCEB7}" {
+     TargetStorage "Back/GD_MR_TRIZIP_OD.et"
+     PrefabsToSpawn {
+      "{72D65F6D8CE38B0C}Prefabs/Weapons/Magazines/BWAR_Magazine_PzF3_1rnd_DM72A1_HEAT_Extended.et" "{72D65F6D8CE38B0C}Prefabs/Weapons/Magazines/BWAR_Magazine_PzF3_1rnd_DM72A1_HEAT_Extended.et"
+     }
+    }
+   }
+  }
+ }
+ coords 115.795 1 112.996
+}

@@ -1,0 +1,59 @@
+SCR_ChimeraCharacter : "{75A3814724494946}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_BaseLoadout.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_CharacterFactionAffiliationComponent "{6063106E37B90E37}" {
+   "faction affiliation" "BWAR"
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_sFaction "BWAR"
+   }
+  }
+  CharacterGrenadeSlotComponent "{520EA1D2F659CE6E}" {
+   WeaponTemplate "{F253D67BA9380DF5}Prefabs/Weapons/Grenades/BWAR_Grenade_DM51_Frag.et"
+  }
+  CharacterGrenadeSlotComponent "{5A6CDA0CCF43068E}" {
+   WeaponTemplate "{5CC1F37D358B24B1}Prefabs/Weapons/Grenades/BWAR_Smoke_DM45.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{2ECD2866FBA4C20E}Prefabs/Characters/HeadGear/Gefechtshelm_SK/Variants/BWAR_Helmet_BWAR_Character_BaseLoadout_3FT.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{20AD6831782C3F1B}Prefabs/Characters/Uniforms/BWAR_Feldbluse_3FT.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{E39BADE920886331}Prefabs/Characters/Vests/MOBAST/BWAR_Vest_Mobast.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{E08B781FC1211771}Prefabs/Characters/Uniforms/BWAR_Feldhose_3FT.et"
+    }
+    LoadoutSlotInfo Boots {
+     Prefab "{253C75176D3BF9A4}Prefabs/Characters/Boots/BWAR_Haix_Sable_Base.et"
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab ""
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A00A6AAA54EFB8}" {
+     TargetStorage "Pants/BWAR_Feldhose_3FT.et"
+     PrefabsToSpawn {
+      "{922F95F91943F69A}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded_US.et" "{61D4F80E49BF9B12}Prefabs/Items/Equipment/Compass/Compass_SY183.et" "{6E35D94130954509}Prefabs/Items/Equipment/Accessories/ETool_ALICE/ETool_ALICE_FreeRoamBuilding_Gadget.et" "{F088066F5F807748}Prefabs/Weapons/Attachments/Bayonets/Bayonet_OKC3S.et" "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et" "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et" "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{5CC1F37D358B24B1}Prefabs/Weapons/Grenades/BWAR_Smoke_DM45.et" "{5CC1F37D358B24B1}Prefabs/Weapons/Grenades/BWAR_Smoke_DM45.et" "{F253D67BA9380DF5}Prefabs/Weapons/Grenades/BWAR_Grenade_DM51_Frag.et"
+     }
+    }
+    ItemsInitConfigurationItem "{68A00A6AAA7D386F}" {
+     Enabled 0
+     TargetStorage "Jacket/BWAR_Feldbluse_3FT.et"
+    }
+    ItemsInitConfigurationItem "{68A00A6AAA6E64F1}" {
+     TargetStorage "Jacket/BWAR_Feldbluse_3FT.et"
+    }
+   }
+  }
+ }
+ coords 114.237 1 126.45
+}

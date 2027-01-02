@@ -1,0 +1,16 @@
+GenericEntity : "{F2AB197A205EFF9C}Prefabs/Weapons/Rifles/NKG36/FFAA_AG36E.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{68E8EC3A9BD1CB21}" {
+     AttachmentSlot InventoryStorageSlot Handguard {
+      Prefab "{2581C3BA5560B619}Prefabs/Weapons/Attachments/Underbarrel/FFAA_UGL_AG36.et"
+     }
+    }
+   }
+  }
+ }
+ coords 847.091 573.236 10550.635
+ angles 0 0 0
+}

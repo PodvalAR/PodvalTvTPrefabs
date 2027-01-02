@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{83F6BC0405028E65}Terrains/Common/WeatherPresets/Items/dim_Variant_Cloudy_Cumulus_items_Cinema.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+  CONFResourceClass Xbox : PC {
+  }
+ }
+}

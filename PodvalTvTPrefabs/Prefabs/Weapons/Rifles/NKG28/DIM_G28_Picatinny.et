@@ -1,0 +1,15 @@
+GenericEntity : "{39FC8ABA86604623}Prefabs/Weapons/Rifles/NKG28/G28_Picatinny.et" {
+ ID "5260C45AAAA407F4"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{69BCD2F3BD539869}" {
+     AttachmentSlot InventoryStorageSlot Optic {
+      Prefab "{877A364D5267A756}Prefabs/Weapons/Attachments/Optics/PMII_DMR/BWAR_PMII_3-20x50_MicroT1.et"
+     }
+    }
+   }
+  }
+ }
+ coords 116.129 1.175 99.346
+}

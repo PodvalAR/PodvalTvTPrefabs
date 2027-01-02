@@ -1,0 +1,54 @@
+GameEntity : "{B89432A8B5F489E5}Prefabs/Characters/Core/Uniform_Base.et" {
+ ID "5104869D194C6243"
+ components {
+  SCR_ItemOutfitFactionComponent "{6B10C66ACA481D2B}" {
+   m_OutfitDataHolder SCR_OutfitFactionDataHolder "{6B10C66ACA481D1D}" {
+    m_aOutfitFactionData {
+     SCR_OutfitFactionData "{6B10C66ACA481D1B}" {
+      m_AffiliatedFactionKey "US"
+     }
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "#TF-Character-Terra_arma_shirt-Name"
+     Description "#TF-Character-Terra_arma_shirt-Description"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      PreviewModel "{F04605FF892F5CBF}Assets/Characters/Uniforms/Terra_arma_shirt/terra_arma_shirt.xob"
+     }
+    }
+   }
+   UseCapacityCoefficient 0
+   MaxItemSize 10 10 10
+   m_fMaxWeight 10
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   AreaType LoadoutJacketArea "{6B10C66ACA481D12}" {
+   }
+   Slots {
+    LoadoutSlotInfo DummyBelt {
+     Enabled 0
+     Prefab ""
+    }
+   }
+   WornModel "{F04605FF892F5CBF}Assets/Characters/Uniforms/Terra_arma_shirt/terra_arma_shirt.xob"
+   WornMaterialsOverride {
+    ""
+   }
+   ItemModel "{945481DB051BF3E3}Assets/Characters/Uniforms/Terra_arma_shirt/terra_arma_shirt_item.xob"
+   ItemMaterialsOverride {
+    ""
+   }
+   DeflatedModel "{F04605FF892F5CBF}Assets/Characters/Uniforms/Terra_arma_shirt/terra_arma_shirt.xob"
+   AreaTypeWhenModelChange {
+    LoadoutJacketArea "{6B10C66ACA481D0F}" {
+    }
+   }
+  }
+ }
+ coords 181.563 51 2438.235
+}

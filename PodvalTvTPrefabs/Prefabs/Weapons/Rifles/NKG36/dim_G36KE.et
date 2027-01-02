@@ -1,0 +1,26 @@
+GenericEntity : "{B5C6C5A84DD7C05F}Prefabs/Weapons/Rifles/NKG36/FFAA_G36KE.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    AttachmentSlotComponent "{68E8EC3A9BD1CB21}" {
+     AttachmentSlot InventoryStorageSlot Handguard {
+      Prefab "{7B1A8D04707831CB}Prefabs/Weapons/Attachments/Handguards/Handguard_G36/FFAA_HG_G36_KE_BT.et"
+     }
+    }
+    AttachmentSlotComponent "{6915161C2AD4E9C7}" {
+     AttachmentSlot InventoryStorageSlot Optic {
+      Offset -0.0005 -0.02 0.0436
+      Prefab "{C2012E5C68B2FE0A}Prefabs/Weapons/Attachments/Optics/ZO4x30/BWAR_ZO4x30_RSAS.et"
+     }
+    }
+    AttachmentSlotComponent "{6982B60EA4ECA0C3}" {
+     AttachmentSlot InventoryStorageSlot Grip {
+      Prefab "{4796659610CD3AD1}Prefabs/Weapons/Attachments/Grips/FFAA_Grip_MOERVG.et"
+     }
+    }
+   }
+  }
+ }
+ coords 120.677 1.236 129.81
+}

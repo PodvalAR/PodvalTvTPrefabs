@@ -1,0 +1,16 @@
+GameEntity : "{A31775F8CD53C088}Prefabs/Characters/HeadGear/Helmet_Spartan3/dim_Helmet_Spartan3_MC_2.et" {
+ ID "50D485E1435D6C72"
+ components {
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo Goggles {
+     Prefab "{8F3364A5F7906886}Prefabs/Characters/Eyewear/Eyewear_6b50/GD_Eyewear_6b50_wear_on_6b47.et"
+    }
+    RHS_LoadoutSlotInfo NVG {
+     Prefab ""
+    }
+   }
+  }
+ }
+ coords 5255.566 179.47 3644.402
+}

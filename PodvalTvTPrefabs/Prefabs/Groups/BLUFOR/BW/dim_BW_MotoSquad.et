@@ -1,0 +1,16 @@
+SCR_AIGroup : "{000CD338713F2B5A}Prefabs/AI/Groups/Group_Base.et" {
+ ID "0000000000000001"
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "1"
+  }
+  PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+  }
+ }
+ coords 104.123 1 98.44
+ m_faction "BWAR"
+ m_aUnitPrefabSlots {
+  "{32E530A6EE5D6123}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_SL.et" "{3522CAF788DBDBE0}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_TL.et" "{0D7A1FA3B296D7D3}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_MG.et" "{0D7A1FA3B296D7D3}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_MG.et" "{87C5A878A550DD6C}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_AT.et" "{3414080D6A001061}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Rifleman.et" "{52B8BF982B6EAA1A}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_GL.et" "{97EFE0024F769277}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Medic.et" "{09E3FCBE8D3BC027}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Crew.et" "{09E3FCBE8D3BC027}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Crew.et"
+ }
+ m_sCustomNameSet "Panzergrenadiergruppe"
+}

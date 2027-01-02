@@ -19,4 +19,9 @@ PS_GameModeCoop : "{0F307326459A1395}Prefabs/MP/Modes/GameMode_Base.et" {
  m_bDisableGarbageSystem 1
  m_bFreezeTimeShootingForbiden 1
  m_bDisableBuildingModeAfterFreezeTime 1
+ m_bDefenseRotation 1
+ m_iDefenseRotationCooldownMs 0
+ m_bPDRSoloDefenseRotation 0
+ m_bPDRVerifiedSquadsOnly 1
+ m_iPDRAttackPriorityCooldownMs 30000
 }

@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Color 0.024 0.039 0.08 1
+ BCRMap "{B8BCEF6C5DA28CC1}Assets/Characters/Uniforms/Shirt_Velocity/Data/velocityshirt_longsleeve_Tan_BCR.edds"
+ NMOMap "{68F9892CB86DE0F7}Assets/Characters/Uniforms/Shirt_Velocity/Data/velocityshirt_longsleeve_NMO.edds"
+}

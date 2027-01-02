@@ -1,0 +1,106 @@
+Turret : "{C92225DD023B0878}Prefabs/Vehicles/Wheeled/K4386/VehParts/Turret_K4386.et" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Object "{0A1F9C3A189C5474}Assets/Vehicles/Tracked/Kurganets-25/VehParts/Turret_RWCS/Turret_RWCS_Kord.xob"
+  }
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   DoorInfoList {
+    CompartmentDoorReference "{627A003472D7784B}" {
+     AnimDoorIndex 0
+    }
+   }
+   CompartmentSlots {
+    RHS_TurretCompartmentSlot TurretCompartment {
+     CompartmentAction SCR_GetInUserAction "{5086CC2CFDD3A05A}" {
+      ParentContextList {
+       "door_l01" "door_r01"
+      }
+     }
+     GetOutAction SCR_GetOutAction "{509D56664FF79DDB}" {
+      ParentContextList {
+       "door_l01" "door_r01"
+      }
+     }
+     JumpOutAction SCR_JumpOutAction "{5D0B1D47DC1C5730}" {
+      ParentContextList {
+       "door_l01" "door_r01"
+      }
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{509D566648F37562}" {
+      ParentContextList {
+       "gunner"
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{B1CB25848A3D93A8}" {
+      Offset 0.571 1.2415 -0.7837
+      Angles 0 -7.9104 0
+     }
+    }
+   }
+  }
+  TurretComponent "{6265449F6C083A23}" {
+   components {
+    RHS_VehicleNightVisionComponent "{6265449F6C083AC1}" {
+     Enabled 0
+    }
+    RHS_VehicleThermalComponent "{69C34D659B255240}" {
+     Enabled 0
+    }
+   }
+  }
+  SlotManagerComponent "{6265449F6C083AF0}" {
+   Slots {
+    EntitySlotInfo number1 {
+     Offset -0.7256 0.6998 -0.1605
+     Angles 0 -3.249 0.5756
+    }
+    EntitySlotInfo number2 {
+     Offset -0.7207 0.6998 -0.2478
+     Angles 0 -3.249 0.5756
+    }
+    EntitySlotInfo number3 {
+     Offset -0.7158 0.6998 -0.3318
+     Angles 0 -3.249 0.5756
+    }
+   }
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   AttachType InventoryStorageSlot "{0AACE7470E421D82}" {
+    Offset 0 0.0821 -0.2509
+   }
+   WeaponTemplate "{5D430A6A42C2F0F5}Prefabs/Weapons/HeavyWeapons/2A42/dim_2a42.et"
+  }
+  WeaponSlotComponent "{6265449F6C083AE4}" {
+   AttachType InventoryStorageSlot Rockets {
+    Offset 0 0.0821 -0.2509
+   }
+  }
+  WeaponSlotComponent "{6265449F6C083AFE}" {
+   Enabled 0
+  }
+  ActionsManagerComponent "{51ACD09C7181BA0B}" {
+   ActionContexts {
+    UserActionContext "{6B0CE0594ADAB433}" {
+     UIInfo SCR_ActionContextUIInfo "{6110A28AB504E1A1}" {
+     }
+     ContextName "gunner"
+     Position PointInfo "{51ACFBB061993925}" {
+      PivotID "gunner_idle"
+      Offset 0.583 1.2222 -0.7784
+     }
+     Radius 0.4
+    }
+   }
+  }
+  VehicleAnimationComponent "{6265449F6C0B5422}" {
+   AnimGraph "{E5D9CB02597071F5}Assets/Vehicles/Wheeled/BTR70/workspaces/BTR70.agr"
+   AnimInstance "{F2DBB12250B5F75A}Assets/Vehicles/Wheeled/BTR70/workspaces/BTR_vehicle.asi"
+   AnimInjection AnimationAttachmentInfo "{6265449F6C0B5421}" {
+    AnimGraph "{E5D9CB02597071F5}Assets/Vehicles/Wheeled/BTR70/workspaces/BTR70.agr"
+    AnimInstance "{5F52A6DF918B0033}Assets/Vehicles/Wheeled/BTR70/workspaces/BTR_player.asi"
+   }
+  }
+ }
+ coords 24.161 1 89.086
+}

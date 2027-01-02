@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{73FA5DCCB7273D86}Terrains/Common/WeatherPresets/Variants/dim_Variant_Clear_Cirrus_Cinema.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+  CONFResourceClass Xbox : PC {
+  }
+ }
+}

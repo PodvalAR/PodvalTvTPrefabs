@@ -1,0 +1,19 @@
+GenericEntity : "{B71604F91171D7A4}Prefabs/Weapons/Rifles/AK200/variants/Rifle_AK200_B30_B31S_RailCover_XPS.et" {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    MuzzleComponent "{CA6BE4D6B867541F}" {
+     components {
+      AttachmentSlotComponent "{4E2B66CBA589F625}" {
+       AttachmentSlot InventoryStorageSlot Muzzle {
+        Prefab "{CF17A3DCF383191D}Prefabs/Weapons/Attachments/Muzzle/Supressor_Zenitco_Ten1/Supressor_Zenitco_Ten1.et"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 14360.252 50.906 11970.811
+}

@@ -1,0 +1,44 @@
+SCR_ChimeraCharacter : "{3414080D6A001061}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Rifleman.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#PDVL_Role_MG"
+    Icon "{F98CF71C0B32DEF4}UI/Icons/heave_machine_gunner.edds"
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{71BF671A15BFCF85}Prefabs/Weapons/MachineGuns/FFAA_MG4/dim_FFAA_MG4.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Vest {
+     Prefab "{7841E292E8A8B8B5}Prefabs/Characters/Vests/Belt_KBS/BWAR_Belt_KBS_MG_3FT.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6B0EF96F478FD2B6}" {
+     TargetStorage "Vest/BWAR_Belt_KBS_MG_3FT.et/Hydration/BWAR_Pouches_Hydration_3FT.et"
+     PrefabsToSpawn {
+      "{9D2CD4F63EB50193}Prefabs/Weapons/Magazines/Box_556x45_MG4_200rnd_4ball_1Tracer.et" "{9D2CD4F63EB50193}Prefabs/Weapons/Magazines/Box_556x45_MG4_200rnd_4ball_1Tracer.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0EF96BAAD0FA0D}" {
+     TargetStorage "Vest/BWAR_Belt_KBS_MG_3FT.et/MagazinePouch_1/BWAR_Pouches_MG_3FT.et"
+     PrefabsToSpawn {
+      "{9D2CD4F63EB50193}Prefabs/Weapons/Magazines/Box_556x45_MG4_200rnd_4ball_1Tracer.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0EF96BAA269366}" {
+     TargetStorage "Vest/BWAR_Belt_KBS_MG_3FT.et/MagazinePouch_2/BWAR_Pouches_MG_3FT.et"
+     PrefabsToSpawn {
+      "{9D2CD4F63EB50193}Prefabs/Weapons/Magazines/Box_556x45_MG4_200rnd_4ball_1Tracer.et"
+     }
+    }
+   }
+  }
+ }
+ coords 110.443 1 113.041
+}

@@ -1,0 +1,9 @@
+SCR_AIGroup : "{10627626F923AC02}Prefabs/Groups/BLUFOR/BW/dim_BW_RifleSquad.et" {
+ ID "0000000000000001"
+ coords 15787.698 138.625 8751.308
+ angles 0 15.766 0
+ m_aUnitPrefabSlots {
+  "{D580D73E36643A4F}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Officer.et"
+ }
+ m_sCustomNameSet "Kommandant"
+}

@@ -1,0 +1,13 @@
+GenericEntity : "{2149560A9BEFBAC2}Prefabs/Items/Core/Equip_Accessory_base.et" {
+ ID "521AC0491712FB3A"
+ components {
+  BWAR_PouchEquipmentStorageComponent "{69C96B433BC4415C}" {
+   InitialStorageSlots {
+    SCR_EquipmentStorageSlot Magazine {
+     Offset 0.0435 0.0141 0.0057
+     Prefab "{0018CEC00D1B761B}Prefabs/Weapons/Magazines/Magazine_556x45_G36_30rnd_M855A1_M8556_Last5Tracer.et"
+    }
+   }
+  }
+ }
+}

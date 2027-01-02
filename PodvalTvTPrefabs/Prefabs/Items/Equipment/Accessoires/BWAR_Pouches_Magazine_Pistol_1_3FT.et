@@ -1,0 +1,12 @@
+GenericEntity : "{2149560A9BEFBAC2}Prefabs/Items/Core/Equip_Accessory_base.et" {
+ ID "521AC0491712FB3A"
+ components {
+  BWAR_PouchEquipmentStorageComponent "{69C96B4340EB7C85}" {
+   InitialStorageSlots {
+    SCR_EquipmentStorageSlot Magazine {
+     Prefab "{88C0C4C6D14EF158}Prefabs/Weapons/Magazines/BWAR_Magazine_9x19_P8_15rnd_DM11_Ball.et"
+    }
+   }
+  }
+ }
+}

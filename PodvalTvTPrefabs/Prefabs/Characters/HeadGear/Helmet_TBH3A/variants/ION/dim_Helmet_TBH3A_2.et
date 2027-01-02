@@ -1,0 +1,16 @@
+GameEntity : "{5F5D712A4700FC45}Prefabs/Characters/HeadGear/Helmet_TBH3A/variants/ION/Helmet_TBH3A_HC_Peltor_Blk_ION.et" {
+ ID "50D485E1435D6C72"
+ components {
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   Slots {
+    RHS_LoadoutSlotInfo NVG {
+     Prefab "{B7BA7694F821F556}Prefabs/Items/Equipment/Nightvision/PVS14/NVG_PVS14Dual.et"
+    }
+    LoadoutSlotInfo hair {
+     Prefab "{3A0BB8A99E5A0A8C}Prefabs/Characters/HeadGear/Hair_3.et"
+    }
+   }
+  }
+ }
+ coords 14718.602 50.906 12222.33
+}

@@ -1,0 +1,17 @@
+GenericEntity : "{2149560A9BEFBAC2}Prefabs/Items/Core/Equip_Accessory_base.et" {
+ ID "521AC0491712FB3A"
+ components {
+  SCR_UniversalInventoryStorageComponent "{69C96B403D75E180}" {
+   Attributes SCR_ItemAttributeCollection "{69C96B403D75E186}" {
+    CommonItemType "BWAR_PISTOL"
+   }
+  }
+  SlotManagerComponent "{69C96B403D75E18C}" {
+   Slots {
+    EntitySlotInfo PistolCosmetic {
+     Prefab "{C611E2974A0DC3E6}Prefabs/Weapons/Handguns/P8/BWAR_Handgun_P8A1.et"
+    }
+   }
+  }
+ }
+}

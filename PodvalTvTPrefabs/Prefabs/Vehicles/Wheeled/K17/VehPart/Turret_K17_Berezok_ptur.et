@@ -1,6 +1,16 @@
 Turret : "{78E9F4C87A36268F}Prefabs/Vehicles/Wheeled/K17/Turret_K17_Berezok.et" {
  ID "51ACD0965653D003"
  components {
+  TurretComponent "{5C829B12B0DE6BCA}" {
+   components {
+    RHS_VehicleNightVisionComponent "{5E7C86A542463356}" {
+     Enabled 0
+    }
+    RHS_VehicleThermalComponent "{69C34D679B189AC9}" {
+     Enabled 0
+    }
+   }
+  }
   WeaponSlotComponent "{5C8E982104284E92}" {
    Enabled 0
    WeaponTemplate ""

@@ -1,0 +1,21 @@
+Turret : "{66596659FB0F645B}Prefabs/Vehicles/Wheeled/BTR70/VehParts/Turret/BTR70_Turret.et" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Object "{0A1F9C3A189C5474}Assets/Vehicles/Tracked/Kurganets-25/VehParts/Turret_RWCS/Turret_RWCS_Kord.xob"
+  }
+  ProcAnimComponent "{51ACD09DB14C45C0}" {
+   Enabled 1
+  }
+  WeaponSlotComponent "{0AACE747111B1282}" {
+   WeaponTemplate ""
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   AttachType InventoryStorageSlot "{0AACE7470E421D82}" {
+    Offset 0 0.0602 1.9184
+   }
+   WeaponTemplate "{2FE97572DC5B4930}Prefabs/Weapons/HeavyWeapons/2A42/dim_Weapon_2A42.et"
+  }
+ }
+ coords 48.529 1 94.731
+}

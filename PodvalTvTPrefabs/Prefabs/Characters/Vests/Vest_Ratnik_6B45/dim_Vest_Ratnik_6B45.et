@@ -1,0 +1,13 @@
+GameEntity : "{7EEFC3B2DCEAFAF3}Prefabs/Characters/Vests/Vest_Ratnik_6B45/Vest_Ratnik_6B45_folded_neck.et" {
+ ID "50D8C49B3558F152"
+ components {
+  BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
+   Slots {
+    LoadoutSlotInfo Neck {
+     Prefab ""
+    }
+   }
+  }
+ }
+ coords 75.318 1 146.892
+}

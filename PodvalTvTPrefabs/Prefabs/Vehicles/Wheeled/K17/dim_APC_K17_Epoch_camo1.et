@@ -1,0 +1,13 @@
+Vehicle : "{3918E80DF5393F8C}Prefabs/Vehicles/Wheeled/K17/APC_K17_Epoch_camo1.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{85F42801A00D118F}Prefabs/Vehicles/Wheeled/K17/dim_Turret_K17_Epoch_camo1.et"
+    }
+   }
+  }
+ }
+ coords 1319.335 114.469 4335.311
+}

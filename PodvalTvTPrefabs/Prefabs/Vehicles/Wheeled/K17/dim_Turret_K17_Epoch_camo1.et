@@ -1,0 +1,61 @@
+Turret : "{AB12F630BD71DBB1}Prefabs/Vehicles/Wheeled/K17/Turret_K17_Epoch.et" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{6B1D0D5809DC0561}" {
+     SourceMaterial "Hull"
+     AssignedMaterial "{63EFB6EEE2602293}Assets/Vehicles/Wheeled/K17bumerang/Data/camo1/Hull_camo.emat"
+    }
+    MaterialAssignClass "{6B1D0D5809DC0557}" {
+     SourceMaterial "KaZ"
+     AssignedMaterial "{E3A81A39346241FD}Assets/Vehicles/Wheeled/K17bumerang/Data/camo1/KaZ_camo.emat"
+    }
+    MaterialAssignClass "{6B1D0D5809DC0555}" {
+     SourceMaterial "Turret_Epoch"
+     AssignedMaterial "{52750B8B082F90D3}Assets/Vehicles/Wheeled/K17bumerang/Data/camo1/Turret_Epoch_camo.emat"
+    }
+   }
+  }
+  RHS_TurretDestructionComponent "{607C7558E4A8EC70}" {
+   m_aMaterialsRemap {
+    RHS_MaterialRemapContainer "{6B1D0D5809DC054C}" {
+     m_sMaterialName "Hull"
+     m_sMaterialPath "{63EFB6EEE2602293}Assets/Vehicles/Wheeled/K17bumerang/Data/camo1/Hull_camo.emat"
+    }
+    RHS_MaterialRemapContainer "{6B1D0D5809DC054D}" {
+     m_sMaterialName "KaZ"
+     m_sMaterialPath "{E3A81A39346241FD}Assets/Vehicles/Wheeled/K17bumerang/Data/camo1/KaZ_camo.emat"
+    }
+    RHS_MaterialRemapContainer "{6B1D0D5809DC0548}" {
+     m_sMaterialName "Turret_Epoch"
+     m_sMaterialPath "{52750B8B082F90D3}Assets/Vehicles/Wheeled/K17bumerang/Data/camo1/Turret_Epoch_camo.emat"
+    }
+   }
+  }
+  TurretComponent "{5C8290EAF3249ACF}" {
+   components {
+    RHS_VehicleNightVisionComponent "{5E7C86A53E4D2F39}" {
+     Enabled 0
+    }
+    RHS_VehicleThermalComponent "{69C34D67BF9FF1C0}" {
+     Enabled 0
+    }
+   }
+  }
+  SlotManagerComponent "{5D12F938A553D8AF}" {
+   Slots {
+    RegisteringComponentSlotInfo CommanderTurret {
+     Prefab "{4B6FBF638CA45303}Prefabs/Vehicles/Wheeled/K17/Turret_K17_Commander_camo1.et"
+    }
+    RegisteringComponentSlotInfo Comandante {
+     Enabled 0
+     Prefab ""
+    }
+   }
+  }
+  WeaponSlotComponent "{5D14238EEFA282EE}" {
+   WeaponTemplate ""
+  }
+ }
+}
